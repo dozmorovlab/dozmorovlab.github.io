@@ -16,6 +16,18 @@ permalink: "members.html"
 <br>
 <br>
 
+<!--
+<img alt="Brydon Wall" align="left" src="media/people/Brydon_Wall.jpeg" width="100" height="100"/>
+&nbsp;&nbsp;&nbsp;Brydon Wall, Research Analyst I, MS Bioinformatics
+<br>
+&nbsp;&nbsp;&nbsp;GitHub: [WallBPG](https://github.com/WallBPG) 
+<br>
+<br>
+<br>
+-->
+
+## Alumni
+
 <img alt="My (Jasmine) Nguyen" align="left" src="media/people/nguyenm212-sq.jpg" width="100" height="100"/>
 &nbsp;&nbsp;&nbsp;My (Jasmine) Nguyen, Ph.D. candidate, Biostatistics
 <br>
@@ -26,16 +38,6 @@ permalink: "members.html"
 <br>
 <br>
 <br>
-
-<img alt="Brydon Wall" align="left" src="media/people/Brydon_Wall.jpeg" width="100" height="100"/>
-&nbsp;&nbsp;&nbsp;Brydon Wall, Research Analyst I, MS Bioinformatics
-<br>
-&nbsp;&nbsp;&nbsp;GitHub: [WallBPG](https://github.com/WallBPG) 
-<br>
-<br>
-<br>
-
-## Alumni
 
 <img alt="Jonathan Ogata" align="left" src="media/people/Jonathan_Ogata.jpeg" width="100" height="100"/>
 &nbsp;&nbsp;&nbsp;Jonathan Ogata, M.S. Bioinformatics & Genomics Track
