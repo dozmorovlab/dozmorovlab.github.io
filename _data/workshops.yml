@@ -1,0 +1,27 @@
+- title: preciseTAD workshop
+  when: Fall 2020
+  desc: Turning TAD boundary calling into a supervised machine learning problem.
+  links:
+    - { name: Website, url: "https://dozmorovlab.github.io/preciseTADworkshop/" }
+    - { name: GitHub, url: "https://github.com/dozmorovlab/preciseTADworkshop" }
+    - { name: Docker, url: "https://hub.docker.com/r/stilianoudakis/precisetadworkshop" }
+    - { name: Slides, url: "https://stilianoudakis.github.io/slides_preciseTADworkshop/#1" }
+- title: HiCcompare workshop
+  when: Summer 2020
+  desc: Detecting differentially interacting chromatin regions from multiple Hi-C datasets.
+  links:
+    - { name: Website, url: "https://mdozmorov.github.io/HiCcompareWorkshop/" }
+    - { name: GitHub, url: "https://github.com/mdozmorov/HiCcompareWorkshop" }
+    - { name: Docker, url: "https://hub.docker.com/r/mdozmorov/hiccompareworkshop" }
+    - { name: Slides, url: "https://mdozmorov.github.io/Talk_HiCcompare/index.html" }
+- title: Bioinformatics 101
+  when: Fall 2015–2018
+  desc: A series of 10 introductory lectures on enrichment analysis, RNA-seq and ChIP-seq, methylation, and reproducible research.
+- title: Microarray data analysis using R/Bioconductor
+  when: Winter 2013
+  desc: Four-day hands-on workshop in Trivandrum, India.
+  links:
+    - { name: Course material, url: "https://github.com/mdozmorov/ci-workshop" }
+- title: Guest lectures on RNA-seq technology and analysis
+  when: 2017–2024
+  desc: Molecular Biology, Genetics and Epigenetics in Psychiatry (PSYCH691) and Advanced Human Genetics (HGEN502).

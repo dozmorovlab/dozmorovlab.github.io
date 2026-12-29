@@ -1,6 +1,6 @@
 ---
-# Remember to set production_url in your _config.yml file!
-title : Sitemap
+layout: null
 ---
-{% for page in site.pages %}{% if page.group == 'navigation' %}{{ site.production_url }}{{ page.url }}
-{% endif %}{% endfor %}
+{{ site.url }}/
+{% for item in site.nav %}{{ site.url }}{{ item.url }}
+{% endfor %}

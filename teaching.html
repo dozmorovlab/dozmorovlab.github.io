@@ -1,0 +1,34 @@
+---
+title: Teaching
+permalink: /teaching.html
+description: "Graduate courses and workshops in statistical genomics, deep learning, and R programming by Mikhail Dozmorov at Virginia Commonwealth University."
+lede: "Graduate courses in the Department of Biostatistics at VCU, designed and taught by Mikhail Dozmorov. Course materials are open to everyone."
+---
+<div class="wrap">
+  <h2 class="sr-only">Courses</h2>
+  <ul class="plain courses">
+    {% for c in site.data.courses %}
+    <li>
+      <div class="course-meta"><p class="code">{{ c.code }}</p><p>{{ c.when }}</p></div>
+      <div>
+        <h3>{{ c.title }}</h3>
+        <p>{{ c.desc }}</p>
+        <p class="links"><span>Course websites:</span> {% for l in c.links %}<a href="{{ l.url }}">{{ l.name }}</a> {% endfor %}</p>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+  <h2>Workshops and lectures</h2>
+  <ul class="plain courses">
+    {% for c in site.data.workshops %}
+    <li>
+      <div class="course-meta"><p>{{ c.when }}</p></div>
+      <div>
+        <h3>{{ c.title }}</h3>
+        <p>{{ c.desc }}</p>
+        {% if c.links %}<p class="links">{% for l in c.links %}<a href="{{ l.url }}">{{ l.name }}</a> {% endfor %}</p>{% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</div>

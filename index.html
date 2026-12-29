@@ -1,0 +1,88 @@
+---
+title: Home
+home: true
+---
+<section class="hero">
+  <div class="wrap">
+    <h1>Statistical methods and software for the 3D genome</h1>
+    <p>We are a bioinformatics and computational genomics group in the Department of Biostatistics at Virginia Commonwealth University. We study how the genome folds, how folding changes in cancer and other diseases, and we build open-source tools so others can do the same.</p>
+    <p class="actions"><a class="button" href="/software.html">Explore our software</a> <a class="button ghost" href="/publications.html">Read our papers</a></p>
+  </div>
+  <figure>
+    <img src="/assets/img/contact-map.webp" width="2800" height="416" alt="Contact map of a simulated chromosome drawn as a row of blue triangles with orange loops">
+    <figcaption class="wrap">Simulated Hi-C contact map. Each triangle is a topologically associating domain; orange spots are chromatin loops.</figcaption>
+  </figure>
+</section>
+
+<section class="numbers" aria-label="The lab in numbers">
+  <dl class="wrap">
+    <div><dt>original and review papers</dt><dd>180+</dd></div>
+    <div><dt>h-index, December 2026</dt><dd>50</dd></div>
+    <div><dt>R/Bioconductor packages developed</dt><dd>10</dd></div>
+    <div><dt>Ph.D. dissertations advised</dt><dd>5</dd></div>
+  </dl>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>What we work on</h2>
+      <a class="more" href="/research.html">More about our research</a>
+    </div>
+    <div class="areas">
+      <article>
+        {% include fig-3d.svg %}
+        <h3>3D genome organization</h3>
+        <p>Normalizing and comparing Hi-C and single-cell Hi-C data to find chromatin interactions and domains that differ between conditions.</p>
+        <p class="tools"><a href="https://bioconductor.org/packages/multiHiCcompare/">multiHiCcompare</a> <a href="https://bioconductor.org/packages/scHiCcompare/">scHiCcompare</a> <a href="https://bioconductor.org/packages/TADCompare/">TADCompare</a></p>
+      </article>
+      <article>
+        {% include fig-ml.svg %}
+        <h3>AI and machine learning for genomics</h3>
+        <p>Models, from random forests to transformers, that learn the epigenomic signature of domain boundaries and predict them more precisely than Hi-C resolution allows.</p>
+        <p class="tools"><a href="https://github.com/dozmorovlab/EpiTADformer">EpiTADformer</a> <a href="https://bioconductor.org/packages/preciseTAD/">preciseTAD</a></p>
+      </article>
+      <article>
+        {% include fig-annotation.svg %}
+        <h3>Epigenomics and genome annotation</h3>
+        <p>Curated reference sets, such as problematic regions and CTCF binding sites, and methods to interpret genomic regions in their epigenomic context.</p>
+        <p class="tools"><a href="https://bioconductor.org/packages/excluderanges/">excluderanges</a> <a href="https://bioconductor.org/packages/CTCF/">CTCF</a> <a href="https://bioconductor.org/packages/nullranges/">nullranges</a></p>
+      </article>
+      <article>
+        {% include fig-cancer.svg %}
+        <h3>Cancer and immunology</h3>
+        <p>Collaborative analysis of bulk, single-cell, and spatial data to understand drug resistance, metastasis, and autoimmune disease.</p>
+        <p class="tools"><a href="/research.html#cancer">Collaborations</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band tint">
+  <div class="wrap split">
+    <div>
+      <div class="section-head"><h2>News</h2></div>
+      <ul class="news">
+        {% for n in site.data.news limit: 6 %}<li><span class="date">{{ n.date }}</span><p>{{ n.text }}</p></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div>
+      <div class="section-head"><h2>Recent lead and senior author papers</h2></div>
+      <ol class="pubs plain">
+        {% assign lead = site.data.publications | where: "type", "lead" %}{% for p in lead limit: 4 %}{% include pub.html pub=p %}{% endfor %}
+      </ol>
+      <p><a class="more" href="/publications.html">All publications</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap callout">
+    <div>
+      <h2>Work with us</h2>
+      <p>Postdoc, research assistant, and bioinformatics technician positions are available.</p>
+    </div>
+    <a class="button solid" href="/Join.html">See open positions</a>
+  </div>
+</section>

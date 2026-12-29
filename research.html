@@ -1,0 +1,46 @@
+---
+title: Research
+permalink: /research.html
+description: "Research in the Dozmorov Lab: 3D genome organization, AI and machine learning for genomics, epigenomics and genome annotation, and collaborative cancer and immunology studies."
+lede: "Two meters of DNA fold into a nucleus about ten micrometers wide. How they fold helps decide which genes are on, and that folding changes in disease. We develop the statistics and software to measure it."
+---
+<div class="wrap topics">
+  <section id="genome-3d">
+    <div class="topic-fig">{% include fig-3d.svg %}</div>
+    <div class="prose">
+      <h2>3D genome organization</h2>
+      <p>Chromatin conformation capture (Hi-C) measures how often each pair of genomic regions touches. Differences between two Hi-C maps can reflect biology or technical bias, and telling them apart is a statistical problem.</p>
+      <p>We introduced joint normalization of Hi-C maps with HiCcompare, extended it to multiple samples and complex designs with multiHiCcompare, and to sparse single-cell data with scHiCcompare. SpectralTAD and TADCompare find topologically associating domains (TADs), their hierarchy, and how their boundaries change between conditions or over time.</p>
+      <p class="refs"><b>Key papers</b> <a href="https://doi.org/10.1016/j.jmb.2025.169155">scHiCcompare, 2025</a> <a href="https://doi.org/10.3389/fgene.2020.00158">TADCompare, 2020</a> <a href="https://doi.org/10.1186/s12859-020-03652-w">SpectralTAD, 2020</a> <a href="https://doi.org/10.1093/bioinformatics/btz048">multiHiCcompare, 2019</a> <a href="https://doi.org/10.1186/s12859-018-2288-x">HiCcompare, 2018</a></p>
+    </div>
+  </section>
+  <section id="machine-learning">
+    <div class="topic-fig">{% include fig-ml.svg %}</div>
+    <div class="prose">
+      <h2>AI and machine learning for genomics</h2>
+      <p>Hi-C maps domain boundaries to within thousands of base pairs. The proteins that form those boundaries bind at much finer scale. We use epigenomic data to close that gap.</p>
+      <p>preciseTAD predicts boundaries at base-pair resolution, including in cells without Hi-C data. EpiTADformer treats epigenomic signals of neighboring regions as embeddings, much like words in a sentence, and uses a transformer to learn how their positions define a boundary. It also pointed to previously unrecognized roles for ZZZ3 and UBTF at TAD boundaries.</p>
+      <p class="refs"><b>Key papers</b> <a href="https://doi.org/10.1093/bioinformatics/btag892">EpiTADformer, 2026</a> <a href="https://doi.org/10.1007/978-1-0716-4136-1_22">Review of machine learning for 3D genomics, 2025</a> <a href="https://doi.org/10.1093/bioinformatics/btab743">preciseTAD, 2021</a></p>
+    </div>
+  </section>
+  <section id="annotation">
+    <div class="topic-fig">{% include fig-annotation.svg %}</div>
+    <div class="prose">
+      <h2>Epigenomics and genome annotation</h2>
+      <p>Good analysis depends on good reference data. We curate and test the genomic coordinates that many sequencing workflows rely on: excluderanges collects regions prone to alignment artifacts, and CTCF provides binding sites with orientation, for human and mouse assemblies including T2T-CHM13.</p>
+      <p>We also ask whether such resources work as intended. Our assessment of exclusion sets found that they are difficult to reproduce, and that newer assemblies or “sponge” sequences are a sound alternative. Earlier work, GenomeRunner, tests which epigenomic features are enriched in a set of genomic regions, such as disease-associated variants.</p>
+      <p class="refs"><b>Key papers</b> <a href="https://doi.org/10.1093/bioinformatics/btag110">Beyond blacklists, 2026</a> <a href="https://doi.org/10.1093/bioinformatics/btad198">excluderanges, 2023</a> <a href="https://doi.org/10.1093/bioadv/vbac097">CTCF, 2022</a> <a href="https://doi.org/10.1093/bioinformatics/btw169">GenomeRunner, 2016</a></p>
+    </div>
+  </section>
+  <section id="cancer">
+    <div class="topic-fig">{% include fig-cancer.svg %}</div>
+    <div class="prose">
+      <h2>Cancer and immunology</h2>
+      <p>We work with experimental and clinical groups at VCU, the Massey Comprehensive Cancer Center, and other institutions on breast cancer, neuroblastoma, sarcoma, liver cancer, lupus, and other diseases. We are part of the PDXNet network through the United for Health Equity - Living PDX Program (U4HELPP).</p>
+      <p>In a patient-derived xenograft of triple-negative breast cancer, we found that the 3D genome is rewired as tumors become resistant to carboplatin, with new loops and domains and a shift toward active chromatin.</p>
+      <p class="refs"><b>Key papers</b> <a href="https://doi.org/10.1038/s41467-025-64665-8">Synovial sarcoma, 2025</a> <a href="https://doi.org/10.1038/s41598-023-32568-7">3D genome in carboplatin resistance, 2023</a> <a href="https://doi.org/10.1093/gigascience/giab022">Hi-C of patient-derived xenografts, 2021</a> <a href="https://doi.org/10.1002/art.39720">T cells in lupus flares, 2016</a></p>
+      <h3>Data we analyze</h3>
+      <p>Bulk and single-cell RNA-seq, ChIP-seq and ATAC-seq, CUT&amp;RUN, DNA methylation, Hi-C, whole-exome and whole-genome sequencing, and spatial transcriptomics, often together with public resources such as TCGA, CCLE, GTEx, ENCODE, Roadmap Epigenomics, and 4D Nucleome.</p>
+    </div>
+  </section>
+</div>

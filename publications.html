@@ -1,0 +1,29 @@
+---
+title: Publications
+permalink: /publications.html
+description: "Publications of the Dozmorov Lab in 3D genomics, epigenomics, machine learning, and cancer genomics."
+lede: "More than 180 original and review papers. Also on <a href=\"https://scholar.google.com/citations?user=soABR8sAAAAJ&amp;hl=en\">Google Scholar</a>, <a href=\"https://www.ncbi.nlm.nih.gov/myncbi/mikhail.dozmorov.1/bibliography/public/\">PubMed</a>, <a href=\"https://orcid.org/0000-0002-0086-8358\">ORCID</a>, and <a href=\"https://www.biorxiv.org/search/author1%3ADozmorov%2BMikhail\">bioRxiv</a>."
+---
+<div class="wrap">
+  <form class="filters" id="filters" hidden>
+    <label class="search">Search publications <input type="search" id="q" placeholder="Title, author, journal, or year" autocomplete="off"></label>
+    <div class="chips" role="group" aria-label="Filter by type">
+      <button type="button" data-show="all" aria-pressed="true">All</button>
+      <button type="button" data-show="lead" aria-pressed="false">Lead, senior, or co-first author</button>
+      <button type="button" data-show="collaborative" aria-pressed="false">Collaborative</button>
+      <button type="button" data-show="chapter" aria-pressed="false">Book chapters</button>
+      <button type="button" data-show="preprint" aria-pressed="false">Preprints</button>
+    </div>
+    <p id="count" role="status"></p>
+  </form>
+  {% assign years = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+  {% for y in years %}
+  <section class="year" id="y{{ y.name }}">
+    <h2>{{ y.name }}</h2>
+    <ol class="pubs plain">{% for p in y.items %}{% include pub.html pub=p badge=true %}{% endfor %}</ol>
+  </section>
+  {% endfor %}
+  <p class="footnote">* Corresponding author, unless noted otherwise.</p>
+</div>
+<script src="/assets/js/publications.js" defer></script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>

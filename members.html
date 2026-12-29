@@ -1,0 +1,59 @@
+---
+title: Team
+permalink: /members.html
+description: "Mikhail Dozmorov, principal investigator, and alumni of the Dozmorov Lab at Virginia Commonwealth University."
+---
+<div class="wrap">
+  <section class="pi">
+    <img src="/media/people/MikhailDozmorov.jpg" alt="Mikhail Dozmorov" width="394" height="480">
+    <div class="prose">
+      <h2>Mikhail Dozmorov, Ph.D.</h2>
+      <p class="role">Professor, <a href="https://biostatistics.vcu.edu/">Department of Biostatistics</a>, School of Public Health<br>
+      Affiliate faculty, <a href="https://pathology.vcu.edu/">Department of Pathology</a>, School of Medicine<br>
+      Virginia Commonwealth University</p>
+      <p>Mikhail Dozmorov develops statistical methods, machine learning models, and software for genomics, with a focus on the three-dimensional structure of the genome. The path here crossed several fields: computer science and microelectronics in Moscow, a Ph.D. in medical biophysics at the University of Gothenburg, Sweden, postdoctoral training in cancer research at the University of Oklahoma Health Sciences Center, and genomics of autoimmune disease at the Oklahoma Medical Research Foundation, before joining VCU in 2014.</p>
+      <p class="links"><a href="https://github.com/mdozmorov">GitHub</a> <a href="https://scholar.google.com/citations?user=soABR8sAAAAJ&amp;hl=en">Google Scholar</a> <a href="https://www.ncbi.nlm.nih.gov/myncbi/mikhail.dozmorov.1/bibliography/public/">PubMed</a> <a href="https://orcid.org/0000-0002-0086-8358">ORCID</a> <a href="https://www.linkedin.com/in/dozmorov/">LinkedIn</a> <a href="https://x.com/mikhaildozmorov">X</a> <a href="https://sph.vcu.edu/about/portfolio/details/mdozmorov/">Faculty profile</a></p>
+    </div>
+  </section>
+
+  <section class="facts">
+    <div>
+      <h3>Recognition</h3>
+      <ul>
+        <li>Blick Scholar, VCU, 2019–2023</li>
+        <li>Keynote speaker, MCBIOS conference, 2023</li>
+        <li>Young Investigator Award, National IDeA Symposium of Biomedical Research Excellence, 2014</li>
+        <li>Best paper, MCBIOS conference, 2013</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Service to the field</h3>
+      <ul>
+        <li>Bioconductor conferences, organizer and website developer, since 2019</li>
+        <li>Associate Editor, <cite>Bioinformatics Advances</cite>, 2025–2026</li>
+        <li>Statistical Advisor, <cite>PLoS ONE</cite>, 2013–2022</li>
+        <li>MCBIOS society, board member and secretary, 2014–2023</li>
+        <li>Grant reviewer for NIH, NSF, and international funders</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Alumni</h2>
+    <ul class="plain people">
+      {% for p in site.data.alumni %}
+      <li>
+        {% if p.photo %}<img src="/media/people/{{ p.photo }}" alt="{{ p.name | split: ',' | first }}" width="88" height="88" loading="lazy">{% else %}<span class="initials" aria-hidden="true">{{ p.initials }}</span>{% endif %}
+        <div>
+          <h3>{{ p.name }}</h3>
+          <p>{{ p.role }}</p>
+          {% if p.next %}<p class="next">{{ p.next }}</p>{% endif %}
+          <p class="links">{% for l in p.links %}<a href="{{ l.url }}">{{ l.name }}</a> {% endfor %}</p>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <p class="footnote">Interested in joining? See <a href="/Join.html">open positions</a>.</p>
+</div>

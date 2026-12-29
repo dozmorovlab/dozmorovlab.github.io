@@ -1,0 +1,13 @@
+# Newest first. The home page shows the first six.
+- date: Dec 2026
+  text: "Multiplexed detection of microRNA biomarkers of triple-negative breast cancer, with the Dhakal and Harrell labs, is published in <a href=\"https://doi.org/10.1021/acssensors.6c03181\"><cite>ACS Sensors</cite></a>."
+- date: Nov 2026
+  text: "EpiTADformer, our transformer model for TAD boundary detection, is published in <a href=\"https://doi.org/10.1093/bioinformatics/btag892\"><cite>Bioinformatics</cite></a>."
+- date: Jul 2026
+  text: "Mikhail Dozmorov is promoted to Professor."
+- date: Feb 2026
+  text: "Beyond blacklists, our assessment of genomic exclusion sets, is published in <a href=\"https://doi.org/10.1093/bioinformatics/btag110\"><cite>Bioinformatics</cite></a>."
+- date: Nov 2025
+  text: "A study of SUMOylation in synovial sarcoma, led by the Faber lab, is published in <a href=\"https://doi.org/10.1038/s41467-025-64665-8\"><cite>Nature Communications</cite></a>."
+- date: Apr 2025
+  text: "scHiCcompare, an R package for differential analysis of single-cell Hi-C data, is published in <a href=\"https://doi.org/10.1016/j.jmb.2025.169155\"><cite>Journal of Molecular Biology</cite></a>."

@@ -1,6 +1,80 @@
----
-theme :
-  name : twitter
----
-{% include JB/setup %}
-{% include themes/twitter/default.html %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% capture title %}{% if page.home %}{{ site.title }} | {{ site.tagline }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}{% endcapture %}
+  {% assign description = page.description | default: site.description | strip %}
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description | escape }}">
+  <meta name="author" content="{{ site.author }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url | replace: '/index.html', '/' }}">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{{ title | escape }}">
+  <meta property="og:description" content="{{ description | escape }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ site.url }}{{ page.url | replace: '/index.html', '/' }}">
+  <meta property="og:image" content="{{ site.url }}/assets/img/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0f2140">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    // Before the page is drawn, so dark mode does not flash white
+    document.documentElement.classList.add('js');
+    var theme;
+    try { theme = localStorage.getItem('theme'); } catch (e) {}
+    if (theme ? theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.dataset.theme = 'dark';
+  </script>
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/theme.js" defer></script>
+</head>
+<body{% if page.home %} class="home"{% endif %}>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">{% include mark.svg %}<span>{{ site.title }}</span></a>
+      <nav aria-label="Main">
+        <ul>
+          {% for item in site.nav %}<li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+          {% endfor %}
+        </ul>
+      </nav>
+      <button class="theme-switch" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Dark mode">
+        <span class="track"><span class="knob">
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.6" fill="currentColor"/><path d="M12 1.8v2.6M12 19.6v2.6M1.8 12h2.6M19.6 12h2.6M4.8 4.8l1.8 1.8M17.4 17.4l1.8 1.8M4.8 19.2l1.8-1.8M17.4 6.6l1.8-1.8"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.6 14.6A9 9 0 0 1 9.4 3.4a9 9 0 1 0 11.2 11.2z"/></svg>
+        </span></span>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    {% unless page.home %}
+    <div class="page-head">
+      <div class="wrap">
+        <h1>{{ page.heading | default: page.title }}</h1>
+        {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
+      </div>
+    </div>
+    {% endunless %}
+    {{ content | replace: ' Hi-C', ' <span class="nb">Hi-C</span>' }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <p class="footer-name">{{ site.title }}</p>
+        <p><a href="https://biostatistics.vcu.edu/">Department of Biostatistics</a>, School of Public Health<br>
+        Virginia Commonwealth University, Richmond, Virginia</p>
+      </div>
+      <ul>
+        <li><a href="https://github.com/dozmorovlab">GitHub</a></li>
+        <li><a href="https://scholar.google.com/citations?user=soABR8sAAAAJ&amp;hl=en">Google Scholar</a></li>
+        <li><a href="https://orcid.org/0000-0002-0086-8358">ORCID</a></li>
+        <li><a href="https://www.linkedin.com/in/dozmorov/">LinkedIn</a></li>
+        <li><a href="https://x.com/mikhaildozmorov">X</a></li>
+      </ul>
+      <p class="copyright">&copy; {{ site.time | date: '%Y' }} {{ site.author }}</p>
+    </div>
+  </footer>
+</body>
+</html>

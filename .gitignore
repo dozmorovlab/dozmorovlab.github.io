@@ -5,3 +5,5 @@
 .Ruserdata
 _site
 files
+.jekyll-cache
+.sass-cache

@@ -1,0 +1,37 @@
+- title: Statistical Methods for High-throughput Genomic Data I and II
+  code: BIOS658 (formerly BIOS567), BIOS668
+  when: 2016–2018, 2025–2026
+  desc: Statistical genomics from microarray and sequencing technologies to high-dimensional data analysis. Covers R/Bioconductor programming, quality control, normalization, differential expression, dimensionality reduction, clustering, alignment, variant calling, bulk and single-cell RNA-seq, ChIP-seq, methylation, microbial genomics, and chromatin conformation capture.
+  links:
+    - { name: "Part I, 2025", url: "https://bios658-2025.netlify.app/" }
+    - { name: "Part II, 2026", url: "https://bios668-2026.netlify.app/" }
+    - { name: "Part I, 2017", url: "https://mdozmorov.github.io/BIOS567.2017/" }
+    - { name: "Part II, 2018", url: "https://mdozmorov.github.io/BIOS668.2018/" }
+- title: Deep Learning with R
+  code: BIOS691
+  when: 2020, 2025
+  desc: Theory and practice of deep learning. Neural network architectures, the statistical concepts behind training them, and programming with TensorFlow and its Keras front end in R, with skills that carry over to Python.
+  links:
+    - { name: "2025", url: "https://bios691-deep-learning-r-2025.netlify.app/" }
+    - { name: "2020", url: "https://bios691-deep-learning-r.netlify.app/" }
+- title: Biostatistical Computing with R
+  code: BIOS524
+  when: 2020–2024
+  desc: Introduction to R programming. R fundamentals and statistical functions, packages, data management and plotting with the Tidyverse, reproducible research with GitHub, and interactive apps with Shiny.
+  links:
+    - { name: "2023", url: "https://bios524-r-2023.netlify.app/" }
+    - { name: "2022", url: "https://bios524-r-2022.netlify.app/" }
+    - { name: "2021", url: "https://bios524-r-2021.netlify.app/" }
+    - { name: "2020", url: "https://bios524-biostatistical-computing-r.netlify.app/" }
+- title: Cancer Bioinformatics
+  code: BIOS691
+  when: Spring 2021
+  desc: Introduction to genomics, sequencing technologies, and data analysis.
+  links:
+    - { name: "2021", url: "https://bios691-cancer-bioinformatics.netlify.app/" }
+- title: Reproducible Research Tools
+  code: BIOS691
+  when: Summer 2016–2018
+  desc: Fundamentals of computational reproducible research. Lectures and hands-on exercises on best practices of statistical data analysis and programming.
+  links:
+    - { name: "2018", url: "https://mdozmorov.github.io/BIOS691.2018/" }

@@ -1,0 +1,1670 @@
+# One record per paper, newest first. Add new papers at the top; see README.md for the fields.
+
+- title: "Multiplexed Detection of Triple-Negative Breast Cancer miRNA Biomarkers"
+  authors: "Sethi S, Boyd DC, Dashti-Gibson N, Gibson A, Trevino JG, Dozmorov MG, Harrell JC, Dhakal S"
+  journal: "ACS Sens"
+  date: "2026 Dec 17"
+  year: 2026
+  type: collaborative
+  doi: "10.1021/acssensors.6c03181"
+  pmid: "43207278"
+
+- title: "Scavenger Receptor A Functions as a Major Driver of Breast Cancer Metastasis by Orchestrating Macrophage−Tumor Cell Interplay and Remodeling the Lung Metastatic Niche"
+  authors: "Liu Z, Cai J, Guo C, Blevins H, Wang W, Nyugen TA, Zuo D, Wang H, Hwang P, Dozmorov MG, Zhang Y, Li C, Fang X, Das S, Bear HD, Shah S, Fisher PB, Wang XY"
+  journal: "bioRxiv"
+  date: "2026 Dec 11"
+  year: 2026
+  type: collaborative
+  preprint: true
+  doi: "10.64898/2026.12.11.773302"
+
+- title: "EpiTADformer: A Transformer-Based Model for High-Resolution TAD Boundary Detection Using Epigenomic Signal Embeddings"
+  authors: "Nguyen M, Tang S, McClay JL, Harrell JC, Dozmorov MG"
+  journal: "Bioinformatics"
+  date: "2026 Nov 30"
+  year: 2026
+  type: lead
+  doi: "10.1093/bioinformatics/btag892"
+  pmid: "43108756"
+  links:
+    - { name: "Preprint", url: "https://doi.org/10.64898/2026.01.20.700691" }
+    - { name: "GitHub", url: "https://github.com/dozmorovlab/EpiTADformer" }
+
+- title: "Daraxonrasib (RMC-6236) is an effective targeted therapy for RAS-mutant neuroblastoma"
+  authors: "Hill RD, Dalton KM, Kurupi R, Xing Y, Slaughter JM, Roberts J, Kehinde VA, Zhang K, Hu B, Wang L, Kraskauskiene V, Lorenz MR, Saleh J, Koblinski JE, Dozmorov MG, Floros KV, Faber AC"
+  journal: "Mol Cancer Ther"
+  date: "2026 Nov 16"
+  year: 2026
+  type: collaborative
+  doi: "10.1158/1535-7163.MCT-26-0213"
+  pmid: "43042790"
+  links:
+    - { name: "Preprint", url: "https://doi.org/10.64898/2026.02.19.706849" }
+
+- title: "Long-term dysregulation of histone acetylation, BDNF expression, and the hippocampal transcriptome in adult rats exhibiting a depressive-like phenotype following repeated chlorpyrifos exposure"
+  authors: "Ribeiro-Davis A, Hawkins E, Jahr FM, Dozmorov MG, McClay JL, Deshpande LS"
+  journal: "bioRxiv"
+  date: "2026 Nov 2"
+  year: 2026
+  type: collaborative
+  preprint: true
+  doi: "10.64898/2026.11.02.763669"
+
+- title: "Molecular mechanism of augmentation of oncogenic activity of MYC by TAF2 in HCC"
+  authors: "Raha S, Zhang Q, Farrar D, Tseng C, Mendoza RG, Younis RM, Rodriguez KA, Iyer S, Subler MA, Windle JJ, Lai Z, Dozmorov M, Peng JC, Sarkar D"
+  journal: "J Biol Chem"
+  date: "2026 Nov"
+  year: 2026
+  type: collaborative
+  doi: "10.1016/j.jbc.2026.113581"
+  pmid: "42759661"
+
+- title: "Type I Interferon Drives Dysfunction of a Distinct CD8+ HLA-DRB1+ T Cell Subset in Systemic Lupus Erythematosus"
+  authors: "Long H, Carmona E, Dozmorov MG, Sawalha AH"
+  journal: "Arthritis Rheumatol"
+  date: "2026 Aug 10"
+  year: 2026
+  type: collaborative
+  doi: "10.1002/art.70292"
+  pmid: "42574063"
+  links:
+    - { name: "Preprint", url: "https://doi.org/10.64898/2026.01.02.26343348" }
+
+- title: "Structure-guided targeting of the GATAD2A-CHD4 interaction within the MBD2-NuRD complex results in high levels of HbF in adult erythroid cells"
+  authors: "Shang S, Goswami S, Li T, Wang H, Travis C, Dozmorov M, Williams DC, Ginder GD"
+  journal: "bioRxiv"
+  date: "2026 Jul 20"
+  year: 2026
+  type: collaborative
+  preprint: true
+  doi: "10.64898/2026.07.17.739209"
+  pmid: "42539289"
+
+- title: "Orientia tsutsugamushi targets lamin A using Ank effectors and alters chromatin to inhibit NF-κB"
+  authors: "Siff TE, Allen PE, Adcox HE, Blinova S, Chiarelli TJ, Hunt JR, Wang J, Armistead DL, Billingsley JS, O'Bier N, Perry CN, O'Neill KN, Marconi RT, Dozmorov M*, Ottens AK, Carlyon JA"
+  journal: "Commun Biol"
+  date: "2026 Apr 11"
+  year: 2026
+  type: collaborative
+  doi: "10.1038/s42003-026-10003-7"
+  pmid: "41965450"
+
+- title: "Striatal Dysregulation of Angpt2 and Circadian Gene Expression in a Rotenone Rat Model of Parkinson's Disease"
+  authors: "Al Saeedy DY, Hawkins E, Dozmorov MG, Tripathi O, Mahdiani S, Jahr FM, AlAzzeh O, Deshpande LS, McClay JL"
+  journal: "J Mol Neurosci"
+  date: "2026 Apr 2"
+  year: 2026
+  type: collaborative
+  doi: "10.1007/s12031-026-02506-z"
+  pmid: "41925987"
+
+- title: "Beyond blacklists: a critical assessment of exclusion set generation strategies and alternative approaches"
+  authors: "Wall BPG, Ogata JD, Nguyen M, Olex AL, Floros KV, Faber AC, McClay JL, Harrell JC, Dozmorov MG"
+  journal: "Bioinformatics"
+  date: "2026 Feb 28"
+  year: 2026
+  type: lead
+  doi: "10.1093/bioinformatics/btag110"
+  pmid: "41826793"
+  links:
+    - { name: "GitHub", url: "https://github.com/dozmorovlab/excluderanges_supplementary" }
+
+- title: "Therapeutic synergies that overcome carboplatin resistance in triple-negative breast cancer"
+  authors: "Altman JE, Valentine A, Dashti-Gibson N, Zboril EK, Boyd DC, Myrick RK, Olex AL, Dozmorov MG, Harrell JC"
+  journal: "J Exp Clin Cancer Res"
+  date: "2026 Feb 3"
+  year: 2026
+  type: collaborative
+  doi: "10.1186/s13046-025-03636-9"
+  pmid: "41630032"
+
+- title: "Targeting SUMOylation promotes cBAF complex stabilization and disruption of the SS18::SSX transcriptome in synovial sarcoma"
+  authors: "Floros KV, Fairchild CK Jr, Li J, Zhang K, Roberts JL, Kurupi R, Paudel D, Xing Y, Hu B, Kraskauskiene V, Hosseini N, Shen S, Inge MM, Smith-Fry K, Li L, Sotiriou A, Dalton KM, Jose A, Abdelfadiel EI, Hill RD, Slaughter JM, Shende M, Lorenz MR, Tanaka N, Kajino T, Nelson ML, Hinojosa MR, Kehinde VA, Belvin BR, Sugiokto FG, Lai Z, Dimopoulos AC, Boikos SA, Stamatouli AM, Lewis JP, Manjili MH, Ebi H, Valerie K, Li R, Poklepovic A, Koblinski JE, Siggers T, Banito A, Dozmorov MG, Jones KB, Radhakrishnan SK, Faber AC"
+  journal: "Nat Commun"
+  date: "2025 Nov 5"
+  year: 2025
+  type: collaborative
+  doi: "10.1038/s41467-025-64665-8"
+  pmid: "41193430"
+  links:
+    - { name: "Preprint", url: "https://doi.org/10.1101/2024.04.25.591023" }
+
+- title: "Tumor cell dissemination is facilitated through regulatory T cell-driven extracellular matrix remodeling"
+  authors: "Garcia-Santillan AD, Lichtenberg JY, Shen H, Rodriguez JM, Makar S, Barra J, Clark NM, Du W, Martinez LM, Hadjis AD, Calicchia T, Dozmorov MG, Bravo-Cordero JJ, Olex AL, Hwang PY, Bos PD"
+  journal: "bioRxiv"
+  date: "2025 Oct 26"
+  year: 2025
+  type: collaborative
+  preprint: true
+  doi: "10.1101/2025.10.25.684515"
+  pmid: "41279036"
+
+- title: "Glycomics Profiling Reveals a Stromal Chondroitin-4-sulfate State that Shapes Platinum Response in Ovarian Cancer"
+  authors: "Peterson EJ, Hampton JD, Clausen TM, Beaudin ARS, Deshmukh SP, Dozmorov MG, McGee Turner JB, Basu A, Vidal-Calvo EE, Leonard CE, Hwang PY, Daugaard M, Salanti A, Weiss RJ, Koblinski JE, Litovchick L, Farrell NP"
+  journal: "bioRxiv"
+  date: "2025 Oct 6"
+  year: 2025
+  type: collaborative
+  preprint: true
+  doi: "10.1101/2025.10.06.675352"
+
+- title: "Repeated Clozapine Administration Causes Extensive Changes to the Expression of Coding and Non-coding RNAs, Including miR-124, in the Mouse Frontal Cortex"
+  authors: "Younis RM, Al Saeedy DY, Dozmorov MG, Jahr FM, Malay S, Mahdiani S, Idris B, Castillo J, Beardsley PM, McClay JL"
+  journal: "Mol Neurobiol"
+  date: "2025 Jul 21"
+  year: 2025
+  type: collaborative
+  doi: "10.1007/s12035-025-05199-4"
+  pmid: "40690135"
+
+- title: "Impact of pharmacist-physician collaborative care on hemoglobin A1c and blood pressure quality measure achievement in primary care"
+  authors: "Wagner TD, Dixon DL, Shin Y, Dozmorov M, Musselman KT, Buffington TM, Hyder H, Kirschner B, Jones RM, Salgado TM"
+  journal: "J Manag Care Spec Pharm"
+  date: "2025 Jun"
+  year: 2025
+  type: collaborative
+  doi: "10.18553/jmcp.2025.31.6.565"
+  pmid: "40443003"
+
+- title: "RNA-sequencing Strain-specific Genome Alignment Increases Differential Expression Findings in Comparison of C57BL/6J and DBA/2J Nucleus Accumbens"
+  authors: "Gnatowski ER, Zellif D, Dozmorov MG, Miles MF"
+  journal: "bioRxiv"
+  date: "2025 May 25"
+  year: 2025
+  type: collaborative
+  preprint: true
+  doi: "10.1101/2025.05.25.656014"
+  pmid: "40475603"
+
+- title: "TATA-box binding protein associated factor 2 (TAF2) in hepatocyte survival and tumorigenesis"
+  authors: "Reghupaty SC, Raha S, Mendoza R, Manna D, Gawi Ermi A, Davis E, Aqeel Y, Subler MA, Koblinski J, Idowu M, Mukhopadhyay N, Lai Z, Fisher PB, Windle JJ, Dozmorov MG, Sarkar D"
+  journal: "Hepatology"
+  date: "2025 May 19"
+  year: 2025
+  type: collaborative
+  doi: "10.1097/HEP.0000000000001406"
+  pmid: "40392063"
+
+- title: "scHiCcompare: An R Package for Differential Analysis of Single-cell Hi-C Data"
+  authors: "Nguyen M, Wall BPG, Harrell JC, Dozmorov MG"
+  journal: "J Mol Biol"
+  date: "2025 Apr 15"
+  year: 2025
+  type: lead
+  doi: "10.1016/j.jmb.2025.169155"
+  pmid: "40246224"
+  links:
+    - { name: "GitHub", url: "https://github.com/dozmorovlab/scHiCcompare" }
+
+- title: "Ablation of LRP6 in alpha-smooth muscle actin-expressing cells abrogates lung inflammation and fibrosis upon bleomycin-induced lung injury"
+  authors: "Sung EA, Dozmorov MG, Song S, Aung T, Park MH, Sime PJ, Chae WJ"
+  journal: "FEBS Lett"
+  date: "2025 Jan 28"
+  year: 2025
+  type: collaborative
+  doi: "10.1002/1873-3468.15106"
+  pmid: "39873304"
+
+- title: "Machine and deep learning methods for predicting 3D genome organization"
+  authors: "Wall BPG, Nguyen M, Harrell JC, Dozmorov MG*"
+  journal: "Methods Mol Biol"
+  date: "2025"
+  year: 2025
+  type: lead
+  doi: "10.1007/978-1-0716-4136-1_22"
+  pmid: "39283464"
+  links:
+    - { name: "Preprint", url: "https://arxiv.org/abs/2403.03231" }
+
+- title: "Upregulation of the neuropeptide receptor calcitonin receptor-like in the spinal cord via MLL2 in a mouse model of paclitaxel-induced peripheral neuropathy"
+  authors: "Sierra S, Herz SM, On D, Dozmorov MG, Damaj MI, Gonzalez-Maeso J"
+  journal: "Mol Pain"
+  date: "2025"
+  year: 2025
+  type: collaborative
+  doi: "10.1177/17448069251314857"
+  pmid: "39905828"
+
+- title: "Genome-wide analysis of hepatic DNA methylation reveals impact of epigenetic aging on xenobiotic metabolism and transport genes in an aged mouse model"
+  authors: "Abudahab S, Kronfol MM, Dozmorov MG, Campbell T, Jahr FM, Nguyen J, AlAzzeh O, Al Saeedy DY, Victor A, Lee S, Malay S, Lapato DM, Halquist MS, McRae M, Deshpande LS, Slattum PW, Price ET, McClay JL"
+  journal: "Geroscience"
+  date: "2024 Dec"
+  year: 2024
+  type: collaborative
+  doi: "10.1007/s11357-024-01137-9"
+  pmid: "38558216"
+
+- title: "Inducible deletion of Ezh2 in CD4+ T cells inhibits kidney T cell infiltration and prevents interstitial nephritis in MRL/lpr lupus-prone mice"
+  authors: "Zheng X, Dozmorov MG, Espinoza L, Bowes MM, Bastacky S, Sawalha AH"
+  journal: "iScience"
+  date: "2024 Oct 9"
+  year: 2024
+  type: collaborative
+  doi: "10.1016/j.isci.2024.111114"
+  pmid: "39498302"
+
+- title: "Single-cell transcriptional atlas of human breast cancers and model systems"
+  authors: "Altman JE, Olex AL, Zboril EK, Walker CJ, Boyd DC, Myrick RK, Hairr NS, Koblinski JE, Puchalapalli M, Hu B, Dozmorov MG, Chen XS, Chen Y, Perou CM, Lehmann BD, Visvader JE, Harrell JC"
+  journal: "Clin Transl Med"
+  date: "2024 Oct"
+  year: 2024
+  type: collaborative
+  doi: "10.1002/ctm2.70044"
+  pmid: "39417215"
+
+- title: "Ninein, a candidate gene for ethanol anxiolysis, shows complex exon-specific expression and alternative splicing differences between C57BL/6J and DBA/2J mice"
+  authors: "Gnatowski ER, Jurmain JL, Dozmorov MG, Wolstenholme JT, Miles MF"
+  journal: "Front Genet"
+  date: "2024 Sep 11"
+  year: 2024
+  type: collaborative
+  doi: "10.3389/fgene.2024.1455616"
+  pmid: "39323865"
+
+- title: "A novel multi-omics mendelian randomization method for gene set enrichment and its application to psychiatric disorders"
+  authors: "Gedik H, Peterson R, Chatzinakos C, Dozmorov MG, Vladimirov V, Riley BP, Bacanu SA"
+  journal: "medRxiv"
+  date: "2024 Apr 15"
+  year: 2024
+  type: collaborative
+  preprint: true
+  doi: "10.1101/2024.04.14.24305811"
+  pmid: "38699366"
+
+- title: "Coordinate transcriptional regulation of ErbB2/3 by C-terminal binding protein 2 signals sensitivity to ErbB2 inhibition in pancreatic adenocarcinoma"
+  authors: "Chougoni KK, Park H, Damle PK, Mason T, Cheng B, Dcona MM, Szomju B, Dozmorov MG, Idowu MO, Grossman SR"
+  journal: "Oncogenesis"
+  date: "2023 Nov 10"
+  year: 2023
+  type: collaborative
+  doi: "10.1038/s41389-023-00498-8"
+  pmid: "37949862"
+
+- title: "Dysregulation of Type I Interferon (IFN-I) Signaling: A Potential Contributor to Racial Disparity in Hepatocellular Carcinoma (HCC)"
+  authors: "Reghupaty SC, Kanwal S, Mendoza RG, Davis E, Li H, Lai Z, Dozmorov MG, Faison MO, Siddiqui RA, Sarkar D"
+  journal: "Cancers (Basel)"
+  date: "2023 Aug 27"
+  year: 2023
+  type: collaborative
+  doi: "10.3390/cancers15174283"
+  pmid: "37686559"
+
+- title: "Yin Yang 1 controls cerebellar astrocyte maturation"
+  authors: "Mockenhaupt K, Tyc KM, McQuiston A, Gonsiewski AK, Zarei-Kheirabadi M, Hariprashad A, Biswas DD, Gupta AS, Olex AL, Singh SK, Waters MR, Dupree JL, Dozmorov MG, Kordula T"
+  journal: "Glia"
+  date: "2023 Jul 7"
+  year: 2023
+  type: collaborative
+  doi: "10.1002/glia.24434"
+  pmid: "37417428"
+
+- title: "MBD2a-NuRD binds to the methylated γ-globin gene promoter and uniquely forms a complex required for silencing of HbF expression"
+  authors: "Shang S, Li X, Azzo A, Truong T, Dozmorov M, Lyons C, Manna AK, Williams DC Jr, Ginder GD"
+  journal: "Proc Natl Acad Sci U S A"
+  date: "2023 Jun 20"
+  year: 2023
+  type: collaborative
+  doi: "10.1073/pnas.2302254120"
+  pmid: "37307480"
+
+- title: "Stratification of Tamoxifen Synergistic Combinations for the Treatment of ER+ Breast Cancer"
+  authors: "Zboril EK, Grible JM, Boyd DC, Hairr NS, Leftwich TJ, Esquivel MF, Duong AK, Turner SA, Ferreira-Gonzalez A, Olex AL, Sartorius CA, Dozmorov MG, Harrell JC"
+  journal: "Cancers (Basel)"
+  date: "2023 Jun 14"
+  year: 2023
+  type: collaborative
+  doi: "10.3390/cancers15123179"
+  pmid: "37370789"
+
+- title: "bootRanges: flexible generation of null sets of genomic ranges for hypothesis testing"
+  authors: "Mu W, Davis ES, Lee S, Dozmorov MG, Phanstiel DH, Love MI"
+  journal: "Bioinformatics"
+  date: "2023 May 4"
+  year: 2023
+  type: collaborative
+  doi: "10.1093/bioinformatics/btad190"
+  pmid: "37042725"
+
+- title: "matchRanges: generating null hypothesis genomic ranges via covariate-matched sampling"
+  authors: "Davis ES, Mu W, Lee S, Dozmorov MG, Love MI, Phanstiel DH"
+  journal: "Bioinformatics"
+  date: "2023 May 4"
+  year: 2023
+  type: collaborative
+  doi: "10.1093/bioinformatics/btad197"
+  pmid: "37084270"
+
+- title: "excluderanges: exclusion sets for T2T-CHM13, GRCm39, and other genome assemblies"
+  authors: "Ogata JD, Mu W, Davis ES, Xue B, Harrell JC, Sheffield NC, Phanstiel DH, Love MI, Dozmorov MG"
+  journal: "Bioinformatics"
+  date: "2023 Apr 3"
+  year: 2023
+  type: lead
+  doi: "10.1093/bioinformatics/btad198"
+  pmid: "37067481"
+  links:
+    - { name: "Preprint", url: "https://doi.org/10.1101/2022.11.21.517407" }
+    - { name: "GitHub", url: "https://github.com/dozmorovlab/excluderanges" }
+
+- title: "Rewiring of the 3D genome during acquisition of carboplatin resistance in a triple-negative breast cancer patient-derived xenograft"
+  authors: "Dozmorov MG*, Marshall MA, Rashid NS, Grible JM, Valentine A, Olex AL, Murthy K, Chakraborty A, Reyna J, Figueroa DS, Hinojosa-Gonzalez L, Da-Inn Lee E, Baur BA, Roy S, Ay F, Harrell JC"
+  journal: "Sci Rep"
+  date: "2023 Apr 3"
+  year: 2023
+  type: lead
+  doi: "10.1038/s41598-023-32568-7"
+  pmid: "37012431"
+
+- title: "The Aryl Hydrocarbon Receptor, Epigenetics and the Aging Process"
+  authors: "Abudahab S, Price ET, Dozmorov MG, Deshpande LS, McClay JL"
+  journal: "J Nutr Health Aging"
+  date: "2023 Apr"
+  year: 2023
+  type: collaborative
+  doi: "10.1007/s12603-023-1908-1"
+  pmid: "37170437"
+
+- title: "Ezh2 knockout in B cells impairs plasmablast differentiation and ameliorates lupus-like disease in MRL/lpr mice"
+  authors: "Zheng X, Dozmorov MG, Strohlein CE, Bastacky S, Sawalha AH"
+  journal: "Arthritis Rheumatol"
+  date: "2023 Mar 10"
+  year: 2023
+  type: collaborative
+  doi: "10.1002/art.42492"
+  pmid: "36897808"
+
+- title: "Discovering Synergistic Compounds with BYL-719 in PI3K Overactivated Basal-like PDXs"
+  authors: "Boyd DC, Zboril EK, Olex AL, Leftwich TJ, Hairr NS, Byers HA, Valentine AD, Altman JE, Alzubi MA, Grible JM, Turner SA, Ferreira-Gonzalez A, Dozmorov MG, Harrell JC"
+  journal: "Cancers (Basel)"
+  date: "2023 Mar 3"
+  year: 2023
+  type: collaborative
+  doi: "10.3390/cancers15051582"
+  pmid: "36900375"
+
+- title: "Astrocyte Elevated Gene-1 Cys75 S-Palmitoylation by ZDHHC6 Regulates Its Biological Activity"
+  authors: "Komaniecki G, Camarena MDC, Gelsleichter E, Mendoza R, Subler M, Windle JJ, Dozmorov MG, Lai Z, Sarkar D, Lin H"
+  journal: "Biochemistry"
+  date: "2022 Dec 22"
+  year: 2022
+  type: collaborative
+  doi: "10.1021/acs.biochem.2c00583"
+  pmid: "36548985"
+
+- title: "Sphingosine kinase 2 in stromal fibroblasts creates a hospitable tumor microenvironment in breast cancer"
+  authors: "Weigel C, Maczis MA, Palladino END, Green CD, Maceyka M, Guo C, Wang XY, Dozmorov MG, Milstien S, Spiegel S"
+  journal: "Cancer Res"
+  date: "2022 Dec 21"
+  year: 2022
+  type: collaborative
+  doi: "10.1158/0008-5472.CAN-22-1638"
+  pmid: "36541910"
+
+- title: "CTCF: an R/bioconductor data package of human and mouse CTCF binding sites"
+  authors: "Dozmorov MG*, Mu W, Davis ES, Lee S, Triche TJ Jr, Phanstiel DH, Love MI"
+  journal: "Bioinform Adv"
+  date: "2022 Dec 16"
+  year: 2022
+  type: lead
+  doi: "10.1093/bioadv/vbac097"
+  pmid: "36699364"
+
+- title: "Transcriptomic changes underlying EGFR inhibitor resistance in human and mouse models of basal-like breast cancer"
+  authors: "Rashid NS, Boyd DC, Olex AL, Grible JM, Duong AK, Alzubi MA, Altman JE, Leftwich TJ, Valentine AD, Hairr NS, Zboril EK, Smith TM Jr, Pfefferle AD, Dozmorov MG, Harrell JC"
+  journal: "Sci Rep"
+  date: "2022 Dec 8"
+  year: 2022
+  type: collaborative
+  doi: "10.1038/s41598-022-25541-3"
+  pmid: "36482068"
+
+- title: "MBD2a-NuRD Binds to the γ-Globin Gene Promoter and Uniquely Forms a Complex Required for Bcl11a Mediated Silencing of Hb F Expression"
+  authors: "Shang S, Li X, Azzo A, Dozmorov M, Truong T, Manna A, Williams DC, Ginder G"
+  journal: "Blood"
+  date: "2022 Nov 15"
+  year: 2022
+  type: collaborative
+  doi: "10.1182/blood-2022-170052"
+  note: "Meeting abstract"
+
+- title: "Genomic screening reveals UBA1 as a potent and druggable target in c-MYC-high TNBC models"
+  authors: "Jacob S, Turner TH, Cai J, Floros KV, Yu AK, Coon CM, Khatri R, Alzubi MA, Jakubik CT, Bouck YM, Puchalapalli M, Shende M, Dozmorov MG, Boikos SA, Hu B, Harrell JC, Benes CH, Koblinski JE, Costa C, Faber AC"
+  journal: "PNAS Nexus"
+  date: "2022 Oct 11"
+  year: 2022
+  type: collaborative
+  doi: "10.1093/pnasnexus/pgac232"
+  pmid: "36712364"
+  links:
+    - { name: "News", url: "https://www.masseycancercenter.org/news/massey-scientists-pinpoint-druggable-target-in-aggressive-breast-cancer" }
+
+- title: "Pharmacologic Inhibition of SHP2 Blocks Both PI3K and MEK Signaling in Low-epiregulin HNSCC via GAB1"
+  authors: "Kurupi R, Floros KV, Jacob S, Chawla AT, Cai J, Hu B, Puchalapalli M, Coon CM, Khatri R, Crowther GS, Egan RK, Murchie E, Greninger P, Dalton KM, Ghotra MS, Boikos SA, Koblinski JE, Harada H, Sun Y, Morgan IM, Basu D, Dozmorov MG, Benes CH, Faber AC"
+  journal: "Cancer Res Commun"
+  date: "2022 Sep 26"
+  year: 2022
+  type: collaborative
+  doi: "10.1158/2767-9764.CRC-21-0137"
+  pmid: "36506869"
+
+- title: "Melanoma differentiation associated gene-9/syndecan binding protein promotes hepatocellular carcinoma"
+  authors: "Manna D, Reghupaty SC, Camarena MDC, Mendoza RG, Subler MA, Koblinski JE, Martin R, Dozmorov MG, Mukhopadhyay ND, Liu J, Qu X, Das SK, Lai Z, Windle JJ, Fisher PB, Sarkar D"
+  journal: "Hepatology"
+  date: "2022 Sep 19"
+  year: 2022
+  type: collaborative
+  doi: "10.1002/hep.32797"
+  pmid: "36120720"
+  links:
+    - { name: "News", url: "https://augustafreepress.com/drug-developed-at-vcu-to-potentially-treat-aggressive-liver-cancer/" }
+    - { name: "News", url: "https://www.miragenews.com/researchers-find-strong-evidence-for-testing-888633/" }
+
+- title: "Differences across sexes on head-twitch behavior and 5-HT2A receptor signaling in C57BL/6J mice"
+  authors: "Jaster AM, Younkin J, Cuddy T, de la Fuente Revenga M, Poklis JL, Dozmorov MG, González-Maeso J"
+  journal: "Neurosci Lett"
+  date: "2022 Aug 10"
+  year: 2022
+  type: collaborative
+  doi: "10.1016/j.neulet.2022.136836"
+  pmid: "35963476"
+
+- title: "High-risk neuroblastoma with NF1 loss of function is targetable using SHP2 inhibition"
+  authors: "Cai J, Jacob S, Kurupi R, Dalton KM, Coon C, Greninger P, Egan RK, Stein GT, Murchie E, McClanaghan J, Adachi Y, Hirade K, Dozmorov MG, Glod J, Boikos SA, Ebi H, Hao H, Caponigro G, Benes CH, Faber AC"
+  journal: "Cell Rep"
+  date: "2022 Jul 26"
+  year: 2022
+  type: collaborative
+  doi: "10.1016/j.celrep.2022.111095"
+  pmid: "35905710"
+
+- title: "A new preclinical model of western diet-induced progression of non-alcoholic steatohepatitis to hepatocellular carcinoma"
+  authors: "Green CD, Weigel C, Brown RDR, Bedossa P, Dozmorov M, Sanyal AJ, Spiegel S"
+  journal: "FASEB J"
+  date: "2022 Jul"
+  year: 2022
+  type: collaborative
+  doi: "10.1096/fj.202200346R"
+  pmid: "35639028"
+
+- title: "Distinct hepatic immunological patterns are associated with the progression or inhibition of hepatocellular carcinoma"
+  authors: "Mirshahi F, Aqbi HF, Isbell M, Manjili SH, Guo C, Saneshaw M, Bandyopadhyay D, Dozmorov M, Khosla A, Wack K, Carrasco-Zevallos OM, Idowu MO, Wang XY, Sanyal AJ, Manjili MH"
+  journal: "Cell Rep"
+  date: "2022 Mar 1"
+  year: 2022
+  type: collaborative
+  doi: "10.1016/j.celrep.2022.110454"
+  pmid: "35235789"
+
+- title: "MYCN upregulates the transsulfuration pathway to suppress the ferroptotic vulnerability in MYCN-amplified neuroblastoma"
+  authors: "Floros KV, Chawla AT, Johnson-Berro MO, Khatri R, Stamatouli AM, Boikos SA, Dozmorov MG, Cowart LA, Faber AC"
+  journal: "Cell Stress"
+  date: "2022 Jan 17"
+  year: 2022
+  type: collaborative
+  doi: "10.15698/cst2022.02.264"
+  pmid: "35174317"
+
+- title: "Analysis of Liver Responses to Non-alcoholic Steatohepatitis by mRNA-Sequencing"
+  authors: "Green CD, Dozmorov MG, Spiegel S"
+  journal: "Methods Mol Biol"
+  date: "2022"
+  year: 2022
+  type: chapter
+  doi: "10.1007/978-1-0716-2128-8_14"
+  pmid: "35212994"
+
+- title: "Exploitation of sulfated glycosaminoglycan status for precision medicine of Triplatin in triple-negative breast cancer"
+  authors: "Hampton JD, Peterson EJ, Katner SJ, Turner TH, Alzubi MA, Harrell JC, Dozmorov MG, Turner JBM, Gigliotti PJ, Kraskauskiene V, Shende M, Idowu MO, Puchallapalli M, Hu B, Litovchick L, Katsuta E, Takabe K, Farrell NP, Koblinski JE"
+  journal: "Mol Cancer Ther"
+  date: "2021 Nov 23"
+  year: 2021
+  type: collaborative
+  doi: "10.1158/1535-7163.MCT-20-0969"
+  pmid: "34815360"
+
+- title: "preciseTAD: A transfer learning framework for 3D domain boundary prediction at base-pair resolution"
+  authors: "Stilianoudakis SC, Marshall MA, Dozmorov MG*"
+  journal: "Bioinformatics"
+  date: "2021 Nov 6"
+  year: 2021
+  type: lead
+  doi: "10.1093/bioinformatics/btab743"
+  pmid: "34741515"
+
+- title: "Dissecting the Balance Between Metabolic and Oncogenic Functions of Astrocyte-Elevated Gene-1/Metadherin"
+  authors: "Rajesh Y, Reghupaty SC, Mendoza RG, Manna D, Banerjee I, Subler MA, Weldon K, Lai Z, Giashuddin S, Fisher PB, Sanyal AJ, Martin RK, Dozmorov MG, Windle JJ, Sarkar D"
+  journal: "Hepatol Commun"
+  date: "2021 Nov 5"
+  year: 2021
+  type: collaborative
+  doi: "10.1002/hep4.1834"
+  pmid: "34741448"
+
+- title: "Identification of nuclear export inhibitor-based combination therapies in preclinical models of triple-negative breast cancer"
+  authors: "Rashid NS, Hairr NS, Murray G, Olex AL, Leftwich TJ, Grible JM, Reed J, Dozmorov MG, Harrell JC"
+  journal: "Transl Oncol"
+  date: "2021 Oct 7"
+  year: 2021
+  type: collaborative
+  doi: "10.1016/j.tranon.2021.101235"
+  pmid: "34628286"
+
+- title: "Overexpression of ERAP2N in Human Trophoblast Cells Promotes Cell Death"
+  authors: "Lospinoso K*, Dozmorov M*, El Fawal N, Raghu R, Chae WJ, Lee ED"
+  journal: "Int J Mol Sci"
+  date: "2021 Aug 10"
+  year: 2021
+  type: equal
+  doi: "10.3390/ijms22168585"
+  pmid: "34445292"
+  note: "Equal contribution"
+
+- title: "Pharmaceutical interference of the EWS-FLI1-driven transcriptome by co-targeting H3K27ac and RNA polymerase activity in Ewing Sarcoma"
+  authors: "Heisey DAR, Jacob S, Lochmann TL, Kurupi R, Ghotra MS, Calbert ML, Shende M, Kato Maves Y, Koblinski JE, Dozmorov MG, Boikos SA, Benes CH, Faber AC"
+  journal: "Mol Cancer Ther"
+  date: "2021 Jul 26"
+  year: 2021
+  type: collaborative
+  doi: "10.1158/1535-7163.mct-20-0489"
+  pmid: "34315769"
+
+- title: "Histone acetylation at the sulfotransferase 1a1 gene is associated with its hepatic expression in normal aging"
+  authors: "Kronfol MM, Abudahab S, Dozmorov MG, Jahr FM, Halquist MS, McRae M, Wijesinghe DS, Price ET, Slattum PW, McClay JL"
+  journal: "Pharmacogenet Genomics"
+  date: "2021 Jul 26"
+  year: 2021
+  type: collaborative
+  doi: "10.1097/fpc.0000000000000443"
+  pmid: "34320608"
+
+- title: "Venetoclax-based rational combinations are effective in models of MYCN-amplified neuroblastoma"
+  authors: "Dalton KM, Krytska K, Lochmann TL, Sano R, Casey C, D'Aulerio A, Khan QA, Stein Crowther G, Coon C, Cai J, Jacob S, Kurupi R, Hu B, Dozmorov M, Greninger P, Souers AJ, Benes CH, Mossé YP, Faber AC"
+  journal: "Mol Cancer Ther"
+  date: "2021 Jun 4"
+  year: 2021
+  type: collaborative
+  doi: "10.1158/1535-7163.MCT-20-0710"
+  pmid: "34088831"
+
+- title: "DNA Methylation in Babies Born to Nonsmoking Mothers Exposed to Secondhand Smoke during Pregnancy: An Epigenome-Wide Association Study"
+  authors: "Fuemmeler BF, Dozmorov MG, Do EK, Zhang JJ, Grenier C, Huang Z, Maguire RL, Kollins SH, Hoyo C, Murphy SK"
+  journal: "Environ Health Perspect"
+  date: "2021 May 19"
+  year: 2021
+  type: collaborative
+  doi: "10.1289/EHP8099"
+  pmid: "34009014"
+
+- title: "Unmasking BCL-2 Addiction in Synovial Sarcoma by Overcoming Low NOXA"
+  authors: "Fairchild CK Jr, Floros KV, Jacob S, Coon CM, Puchalapalli M, Hu B, Harada H, Dozmorov MG, Koblinski JE, Smith SC, Domson G, Leverson JD, Souers AJ, Takebe N, Ebi H, Faber AC, Boikos SA"
+  journal: "Cancers (Basel)"
+  date: "2021 May 12"
+  year: 2021
+  type: collaborative
+  doi: "10.3390/cancers13102310"
+  pmid: "34065859"
+
+- title: "Review of multi-omics data resources and integrative analysis for human brain disorders"
+  authors: "Dong X*, Liu C, Dozmorov M*"
+  journal: "Brief Funct Genomics"
+  date: "2021 May 8"
+  year: 2021
+  type: lead
+  doi: "10.1093/bfgp/elab024"
+  pmid: "33969380"
+
+- title: "Chromatin conformation capture (Hi-C) sequencing of patient-derived xenografts: analysis guidelines"
+  authors: "Dozmorov MG*, Tyc KM, Sheffield NC, Boyd DC, Olex AL, Reed J, Harrell JC*"
+  journal: "Gigascience"
+  date: "2021 Apr 21"
+  year: 2021
+  type: lead
+  doi: "10.1093/gigascience/giab022"
+  pmid: "33880552"
+  links:
+    - { name: "Data", url: "https://doi.org/10.5524/100870" }
+
+- title: "Catastrophic ATP loss underlies a metabolic combination therapy tailored for MYCN-amplified neuroblastoma"
+  authors: "Dalton KM, Lochmann TL, Floros KV, Calbert ML, Kurupi R, Stein GT, McClanaghan J, Murchie E, Egan RK, Greninger P, Dozmorov M, Ramamoorthy S, Puchalapalli M, Hu B, Shock L, Koblinski J, Glod J, Boikos SA, Benes CH, Faber AC"
+  journal: "Proc Natl Acad Sci U S A"
+  date: "2021 Mar 30"
+  year: 2021
+  type: collaborative
+  doi: "10.1073/pnas.2009620118"
+  pmid: "33762304"
+
+- title: "Oncogenic B-Myb Is Associated With Deregulation of the DREAM-Mediated Cell Cycle Gene Expression Program in High Grade Serous Ovarian Carcinoma Clinical Tumor Samples"
+  authors: "Iness AN, Rubinsak L, Meas SJ, Chaoul J, Sayeed S, Pillappa R, Temkin SM, Dozmorov MG, Litovchick L"
+  journal: "Front Oncol"
+  date: "2021 Mar 4"
+  year: 2021
+  type: collaborative
+  doi: "10.3389/fonc.2021.637193"
+  pmid: "33747961"
+
+- title: "Targeting transcription of MCL-1 sensitizes HER2-amplified breast cancers to HER2 inhibitor"
+  authors: "Floros KV, Jacob S, Kurupi R, Fairchild CK, Hu B, Puchalapalli M, E Koblinski J, Dozmorov MG, Boikos SA, Scaltriti M, Faber AC"
+  journal: "Cell Death Dis"
+  date: "2021 Feb 15"
+  year: 2021
+  type: collaborative
+  doi: "10.1038/s41419-021-03457-6"
+  pmid: "33589591"
+
+- title: "Adolescent stress sensitizes the adult neuroimmune transcriptome and leads to sex-specific microglial and behavioral phenotypes"
+  authors: "Bekhbat M, Mukhara D, Dozmorov MG, Stansfield JC, Benusa SD, Hyer MM, Rowson SA, Kelly SD, Qin Z, Dupree JL, Tharp GK, Tansey MG, Neigh GN"
+  journal: "Neuropsychopharmacology"
+  date: "2021 Feb 8"
+  year: 2021
+  type: collaborative
+  doi: "10.1038/s41386-021-00970-2"
+  pmid: "33558677"
+
+- title: "Restoring the DREAM Complex Inhibits the Proliferation of High-Risk HPV Positive Human Cells"
+  authors: "James CD, Saini S, Sesay F, Ko K, Felthousen-Rusbasan J, Iness AN, Nulton T, Windle B, Dozmorov MG, Morgan IM, Litovchick L"
+  journal: "Cancers (Basel)"
+  date: "2021 Jan 27"
+  year: 2021
+  type: collaborative
+  doi: "10.3390/cancers13030489"
+  pmid: "33513914"
+
+- title: "MYCN-amplified neuroblastoma is addicted to iron and vulnerable to inhibition of the system Xc-/glutathione axis"
+  authors: "Floros KV, Cai J, Jacob S, Kurupi R, Fairchild CK, Shende M, Coon CM, Powell KM, Belvin BR, Hu B, Puchalapalli M, Ramamoorthy S, Swift K, Lewis JP, Dozmorov MG, Glod J, Koblinski JE, Boikos SA, Faber AC"
+  journal: "Cancer Res"
+  date: "2021 Jan 22"
+  year: 2021
+  type: collaborative
+  doi: "10.1158/0008-5472.can-20-1641"
+  pmid: "33483374"
+
+- title: "Regulatory T Cells Support Breast Cancer Progression by Opposing IFN-γ- Dependent Functional Reprogramming of Myeloid Cells"
+  authors: "Clark NM, Martinez LM, Murdock S, deLigio JT, Olex AL, Effi C, Dozmorov MG, Bos PD"
+  journal: "Cell Rep"
+  date: "2020 Dec 8"
+  year: 2020
+  type: collaborative
+  doi: "10.1016/j.celrep.2020.108482"
+  pmid: "33296659"
+
+- title: "Gloomy Prospects and Roller Coasters: Finding Coherence in Genome-Wide Association Studies"
+  authors: "Craver CF, Dozmorov M, Reimers M, Kendler KS"
+  journal: "Philos Sci"
+  date: "2020 Dec"
+  year: 2020
+  type: collaborative
+  doi: "10.1086/710519"
+
+- title: "A method for estimating coherence of molecular mechanisms in major human disease and traits"
+  authors: "Dozmorov MG*, Cresswell KG, Bacanu SA, Craver C, Reimers M, Kendler KS"
+  journal: "BMC Bioinformatics"
+  date: "2020 Oct 21"
+  year: 2020
+  type: lead
+  doi: "10.1186/s12859-020-03821-x"
+  pmid: "33087046"
+
+- title: "Assessing the Role of Long-Noncoding RNA in Nucleus Accumbens in Subjects with Alcohol Dependence"
+  authors: "Drake J, McMichael GO, Vornholt ES, Cresswell K, Williamson V, Chatzinakos C, Mamdani M, Hariharan S, Kendler KS, Kalsi G, Riley BP, Dozmorov MG, Miles MF, Bacanu SA, Vladimirov VI"
+  journal: "Alcohol Clin Exp Res"
+  date: "2020 Oct 17"
+  year: 2020
+  type: collaborative
+  doi: "10.1111/acer.14479"
+  pmid: "33067813"
+
+- title: "Neuroretinal-Derived Caveolin-1 Promotes Endotoxin-Induced Inflammation in the Murine Retina"
+  authors: "Gurley JM, Gmyrek GB, McClellan ME, Hargis EA, Hauck SM, Dozmorov MG, Wren JD, Carr DJJ, Elliott MH. Neuroretinal-Derived"
+  journal: "Invest Ophthalmol Vis Sci"
+  date: "2020 Oct 1"
+  year: 2020
+  type: collaborative
+  doi: "10.1167/iovs.61.12.19"
+  pmid: "33079993"
+
+- title: "SpectralTAD: An R Package for Defining a Hierarchy of Topologically Associated Domains Using Spectral Clustering"
+  authors: "Cresswell KG, Stansfield JC, Dozmorov MG*"
+  journal: "BMC Bioinformatics"
+  date: "2020 Jul 20"
+  year: 2020
+  type: lead
+  doi: "10.1186/s12859-020-03652-w"
+  pmid: "32689928"
+
+- title: "Anthrax Edema and Lethal Toxins Differentially Target Human Lung and Blood Phagocytes"
+  authors: "Patel VI, Booth JL, Dozmorov M, Brown BR, Metcalf JP"
+  journal: "Toxins (Basel)"
+  date: "2020 Jul 20"
+  year: 2020
+  type: collaborative
+  doi: "10.3390/toxins12070464"
+  pmid: "32698436"
+
+- title: "Sjögren's Syndrome Minor Salivary Gland CD4+ Memory T Cells Associate with Glandular Disease Features and have a Germinal Center T Follicular Helper Transcriptional Profile"
+  authors: "Joachims ML, Leehan KM, Dozmorov MG, Georgescu C, Pan Z, Lawrence C, Marlin MC, Macwana S, Rasmussen A, Radfar L, Lewis DM, Stone DU, Grundahl K, Scofield RH, Lessard CJ, Wren JD, Thompson LF, Guthridge JM, Sivils KL, Moore JS, Farris AD"
+  journal: "J Clin Med"
+  date: "2020 Jul 8"
+  year: 2020
+  type: collaborative
+  doi: "10.3390/jcm9072164"
+  pmid: "32650575"
+
+- title: "IGFBP-3/IGFBP-3 Receptor System as an Anti-Tumor and Anti-Metastatic Signaling in Cancer"
+  authors: "Cai Q, Dozmorov M, Oh Y"
+  journal: "Cells"
+  date: "2020 May 20"
+  year: 2020
+  type: collaborative
+  doi: "10.3390/cells9051261"
+  pmid: "32443727"
+
+- title: "DNA methylation and histone acetylation changes to cytochrome P450 2E1 regulation in normal aging and impact on rates of drug metabolism in the liver"
+  authors: "Kronfol MM, Jahr FM, Dozmorov MG, Phansalkar PS, Xie LY, Aberg KA, McRae M, Price ET, Slattum PW, Gerk PM, McClay JL"
+  journal: "Geroscience"
+  date: "2020 Mar 27"
+  year: 2020
+  type: collaborative
+  doi: "10.1007/s11357-020-00181-5"
+  pmid: "32221779"
+
+- title: "Gut microbiota manipulation during the prepubertal period shapes behavioral abnormalities in a mouse neurodevelopmental disorder model"
+  authors: "Saunders JM, Moreno JL, Ibi D, Sikaroodi M, Kang DJ, Munoz-Moreno R, Dalmet SS, Garcia-Sastre A, Gillevet PM, Dozmorov MG, Bajaj JS, Gonzalez-Maeso J"
+  journal: "Sci Rep"
+  date: "2020 Mar 13"
+  year: 2020
+  type: collaborative
+  doi: "10.1038/s41598-020-61635-6"
+  pmid: "32170216"
+
+- title: "TADCompare: An R Package for Differential and Temporal Analysis of Topologically Associated Domains"
+  authors: "Cresswell KG, Dozmorov MG*"
+  journal: "Front Genet"
+  date: "2020 Mar 10"
+  year: 2020
+  type: lead
+  doi: "10.3389/fgene.2020.00158"
+  pmid: "32211023"
+
+- title: "Anillin regulates breast cancer cell migration, growth, and metastasis by non-canonical mechanisms involving control of cell stemness and differentiation"
+  authors: "Wang D, Naydenov NG, Dozmorov MG, Koblinski JE, Ivanov AI"
+  journal: "Breast Cancer Res"
+  date: "2020 Jan 7"
+  year: 2020
+  type: collaborative
+  doi: "10.1186/s13058-019-1241-x"
+  pmid: "31910867"
+
+- title: "Longitudinal studies can identify distinct inflammatory cytokines associated with the inhibition or progression of liver cancer"
+  authors: "Mirshahi F, Aqbi HF, Cresswell K, Saneshaw M, Coleman C, Jacobs T, Idowu MO, Dozmorov M, Sanyal AJ, Manjili MH"
+  journal: "Liver Int"
+  date: "2019 Dec 10"
+  year: 2019
+  type: collaborative
+  doi: "10.1111/liv.14323"
+  pmid: "31821689"
+
+- title: "Syndecan-1 facilitates breast cancer metastasis to the brain"
+  authors: "Sayyad MR, Puchalapalli M, Vergara NG, Wangensteen SM, Moore M, Mu L, Edwards C, Anderson A, Kall S, Sullivan M, Dozmorov M, Singh J, Idowu MO, Koblinski JE"
+  journal: "Breast Cancer Res Treat"
+  date: "2019 Jul 20"
+  year: 2019
+  type: collaborative
+  doi: "10.1007/s10549-019-05347-0"
+  pmid: "31327090"
+
+- title: "R Tutorial: Detection of Differentially Interacting Chromatin Regions From Multiple Hi-C Datasets"
+  authors: "Stansfield JC, Tran D, Nguyen T, Dozmorov MG*"
+  journal: "Curr Protoc Bioinformatics"
+  date: "2019 May 24"
+  year: 2019
+  type: lead
+  doi: "10.1002/cpbi.76"
+  pmid: "31125519"
+
+- title: "Pre-existing commensal dysbiosis is a host-intrinsic regulator of tissue inflammation and tumor cell dissemination in hormone receptor-positive breast cancer"
+  authors: "Buchta Rosean C, Bostic RR, Ferey JCM, Feng TY, Azar FN, Tung KS, Dozmorov MG, Smirnova E, Bos PD, Rutkowski MR"
+  journal: "Cancer Res"
+  date: "2019 May 7"
+  year: 2019
+  type: collaborative
+  doi: "10.1158/0008-5472.CAN-18-3464"
+  pmid: "31064848"
+
+- title: "Disruption of the MBD2-NuRD complex but not MBD3-NuRD induces high level HbF expression in human erythroid cells"
+  authors: "Yu X, Azzo A, Bilinovich SM, Li X, Dozmorov M, Kurita R, Nakamura Y, Williams DC Jr, Ginder GD"
+  journal: "Haematologica"
+  date: "2019 Apr 19"
+  year: 2019
+  type: collaborative
+  doi: "10.3324/haematol.2018.210963"
+  pmid: "31004025"
+
+- title: "Separation of breast cancer and organ microenvironment transcriptomes in metastases"
+  authors: "Alzubi MA, Turner TH, Olex AL, Sohal SS, Tobin NP, Recio SG, Bergh J, Hatschek T, Parker JS, Sartorius CA, Perou CM, Dozmorov MG, Harrell JC"
+  journal: "Breast Cancer Res"
+  date: "2019 Mar 6"
+  year: 2019
+  type: collaborative
+  doi: "10.1186/s13058-019-1123-2"
+  pmid: "30841919"
+
+- title: "DYRK1A regulates the recruitment of 53BP1 to the sites of DNA damage in part through interaction with RNF169"
+  authors: "R Menon V, Ananthapadmanabhan V, Swanson S, Saini S, Sesay F, Yakovlev V, Florens L, DeCaprio JA, P Washburn M, Dozmorov M, Litovchick L"
+  journal: "Cell Cycle"
+  date: "2019 Feb 17"
+  year: 2019
+  type: collaborative
+  doi: "10.1080/15384101.2019.1577525"
+  pmid: "30773093"
+
+- title: "multiHiCcompare: joint normalization and comparative analysis of complex Hi-C experiments"
+  authors: "Stansfield JC, Cresswell KG, Dozmorov MG*"
+  journal: "Bioinformatics"
+  date: "2019 Jan 22"
+  year: 2019
+  type: lead
+  doi: "10.1093/bioinformatics/btz048"
+  pmid: "30668639"
+
+- title: "GitHub Statistics as a Measure of the Impact of Open-Source Bioinformatics Software"
+  authors: "Dozmorov MG*"
+  journal: "Front Bioeng Biotechnol"
+  date: "2018 Dec 12"
+  year: 2018
+  type: lead
+  doi: "10.3389/fbioe.2018.00198"
+  pmid: "30619845"
+
+- title: "OKN-007 Increases temozolomide (TMZ) Sensitivity and Suppresses TMZ-Resistant Glioblastoma (GBM) Tumor Growth"
+  authors: "Towner RA, Smith N, Saunders D, Brown CA, Cai X, Ziegler J, Mallory S, Dozmorov MG, Coutinho De Souza P, Wiley G, Kim K, Kang S, Kong DS, Kim YT, Fung KM, Wren JD, Battiste J"
+  journal: "Transl Oncol"
+  date: "2018 Nov 20"
+  year: 2018
+  type: collaborative
+  doi: "10.1016/j.tranon.2018.10.002"
+  pmid: "30468988"
+
+- title: "The Coherence Problem: Finding Meaning in GWAS Complexity"
+  authors: "Reimers MA, Craver C, Dozmorov M, Bacanu SA, Kendler KS"
+  journal: "Behav Genet"
+  date: "2018 Nov 16"
+  year: 2018
+  type: collaborative
+  doi: "10.1007/s10519-018-9935-x"
+  pmid: "30446889"
+
+- title: "RIG-I Signaling via MAVS Is Dispensable for Survival in Lethal Influenza Infection In Vivo"
+  authors: "Wu W, Wang X, Zhang W, Tian L, Booth JL, Duggan ES, More S, Liu L, Dozmorov M, Metcalf JP"
+  journal: "Mediators Inflamm"
+  date: "2018 Nov 8"
+  year: 2018
+  type: collaborative
+  doi: "10.1155/2018/6808934"
+  pmid: "30532653"
+
+- title: "Reforming disease classification system-are we there yet?"
+  authors: "Dozmorov MG*"
+  journal: "Ann Transl Med"
+  date: "2018 Nov 6"
+  year: 2018
+  type: lead
+  doi: "10.21037/atm.2018.09.36"
+  pmid: "30613605"
+
+- title: "The cell cycle regulatory DREAM complex is disrupted by high expression of oncogenic B-Myb"
+  authors: "Iness AN, Felthousen J, Ananthapadmanabhan V, Sesay F, Saini S, Guiley KZ, Rubin SM, Dozmorov M, Litovchick L"
+  journal: "Oncogene"
+  date: "2018 Sep 11"
+  year: 2018
+  type: collaborative
+  doi: "10.1038/s41388-018-0490-y"
+  pmid: "30206359"
+
+- title: "Concomitant PPARα and FXR Activation as a Putative Mechanism of NASH Improvement after Gastric Bypass Surgery: a GEO Datasets Analysis"
+  authors: "Mazzini GS, Khoraki J, Dozmorov M, Browning MG, Wijesinghe D, Wolfe L, Gurski RR, Campos GM"
+  journal: "J Gastrointest Surg"
+  date: "2018 Sep 11"
+  year: 2018
+  type: collaborative
+  doi: "10.1007/s11605-018-3938-z"
+  pmid: "30206765"
+
+- title: "Astrocyte Elevated Gene-1 Regulates Macrophage Activation in Hepatocellular Carcinogenesis"
+  authors: "Robertson CL, Mendoza RG, Jariwala N, Dozmorov M, Mukhopadhyay ND, Subler MA, Windle JJ, Lai Z, Fisher PB, Ghosh S, Sarkar D"
+  journal: "Cancer Res"
+  date: "2018 Sep 4"
+  year: 2018
+  type: collaborative
+  doi: "10.1158/0008-5472.CAN-18-0659"
+  pmid: "30181179"
+
+- title: "Trans-Ethnic Mapping of BANK1 Identifies Two Independent SLE-Risk Linkage Groups Enriched for Co-Transcriptional Splicing Marks"
+  authors: "Martínez-Bueno M, Oparina N, Dozmorov MG, Marion MC, Comeau ME, Gilkeson G, Kamen D, Weisman M, Salmon J, McCune JW, Harley JB, Kimberly R, James JA, Merrill J, Montgomery C, Langefeld CD, Alarcón-Riquelme ME"
+  journal: "Int J Mol Sci"
+  date: "2018 Aug 8"
+  year: 2018
+  type: collaborative
+  doi: "10.3390/ijms19082331"
+  pmid: "30096841"
+
+- title: "HiCcompare: an R-package for joint normalization and comparison of HI-C datasets"
+  authors: "Stansfield JC, Cresswell KG, Vladimirov VI, Dozmorov MG*"
+  journal: "BMC Bioinformatics"
+  date: "2018 Jul 31"
+  year: 2018
+  type: lead
+  doi: "10.1186/s12859-018-2288-x"
+  pmid: "30064362"
+
+- title: "HDAC2-dependent Antipsychotic-like Effects of Chronic Treatment with the HDAC Inhibitor SAHA in Mice"
+  authors: "de la Fuente Revenga M, Ibi D, Saunders JM, Cuddy T, Ijaz MK, Toneatti R, Kurita M, Holloway T, Shen L, Seto J, Dozmorov MG, González-Maeso J"
+  journal: "Neuroscience"
+  date: "2018 Jul 17"
+  year: 2018
+  type: collaborative
+  doi: "10.1016/j.neuroscience.2018.07.010"
+  pmid: "30025863"
+
+- title: "Disease classification: from phenotypic similarity to integrative genomics and beyond"
+  authors: "Dozmorov MG*"
+  journal: "Brief Bioinform"
+  date: "2018 Jun 22"
+  year: 2018
+  type: lead
+  doi: "10.1093/bib/bby049"
+  pmid: "29939197"
+
+- title: "Targeted inhibition of histone H3K27 demethylation is effective in high-risk neuroblastoma"
+  authors: "Lochmann TL, Powell KM, Ham J, Floros KV, Heisey DAR, Kurupi RIJ, Calbert ML, Ghotra MS, Greninger P, Dozmorov M, Gowda M, Souers AJ, Reynolds CP, Benes CH, Faber AC"
+  journal: "Sci Transl Med"
+  date: "2018 May 16"
+  year: 2018
+  type: collaborative
+  doi: "10.1126/scitranslmed.aao4680"
+  pmid: "29769286"
+
+- title: "Gene expression profiling of primary human type I alveolar epithelial cells exposed to Bacillus anthracis spores reveals induction of neutrophil and monocyte chemokines"
+  authors: "Booth JL, Duggan ES, Patel VI, Wu W, Burian DM, Hutchings DC, White VL, Coggeshall KM, Dozmorov MG, Metcalf JP"
+  journal: "Microb Pathog"
+  date: "2018 Apr 25"
+  year: 2018
+  type: collaborative
+  doi: "10.1016/j.micpath.2018.04.039"
+  pmid: "29704667"
+
+- title: "Associations between maternal cytokine levels during gestation and measures of child cognitive abilities and executive functioning"
+  authors: "Dozmorov MG, Bilbo SD, Kollins SH, Zucker N, Do EK, Schechter JC, Zhang JJ, Murphy SK, Hoyo C, Fuemmeler BF"
+  journal: "Brain Behav Immun"
+  date: "2018 Mar 26"
+  year: 2018
+  type: equal
+  doi: "10.1016/j.bbi.2018.03.029"
+  pmid: "29588230"
+
+- title: "Characterizing the efficacy of cancer therapeutics in patient-derived xenograft models of metastatic breast cancer"
+  authors: "Turner TH, Alzubi MA, Sohal SS, Olex AL, Dozmorov MG, Harrell JC"
+  journal: "Breast Cancer Res Treat"
+  date: "2018 Mar 12"
+  year: 2018
+  type: collaborative
+  doi: "10.1007/s10549-018-4748-4"
+  pmid: "29532339"
+
+- title: "Coamplification of miR-4728 protects HER2-amplified breast cancers from targeted therapy"
+  authors: "Floros KV, Lochmann TL, Hu B, Monterrubio C, Hughes MT, Wells JD, Bernadó Morales C, Ghotra MS, Costa C, Souers AJ, Boikos SA, Leverson JD, Tan M, Serra V, Koblinski JE, Arribas J, Prat A, Paré L, Miller TW, Dozmorov MG, Harada H, Windle BE, Scaltriti M, Faber AC"
+  journal: "Proc Natl Acad Sci U S A"
+  date: "2018 Feb 23"
+  year: 2018
+  type: collaborative
+  doi: "10.1073/pnas.1717820115"
+  pmid: "29476008"
+
+- title: "Epithelial-to-Mesenchymal Transition Antagonizes Response to Targeted Therapies in Lung Cancer by Suppressing BIM"
+  authors: "Song KA, Niederst MJ, Lochmann TL, Hata AN, Kitai H, Ham J, Floros KV, Hicks MA, Hu H, Mulvey HE, Drier Y, Heisey DAR, Hughes MT, Patel NU, Lockerman EL, Garcia A, Gillepsie S, Archibald HL, Gomez-Caraballo M, Nulton TJ, Windle BE, Piotrowska Z, Sahingur SE, Taylor SM, Dozmorov M, Sequist LV, Bernstein B, Ebi H, Engelman JA, Faber AC"
+  journal: "Clin Cancer Res"
+  date: "2018 Jan 1"
+  year: 2018
+  type: collaborative
+  doi: "10.1158/1078-0432.CCR-17-1577"
+  pmid: "29051323"
+
+- title: "Proceedings of the 2017 MidSouth Computational Biology and Bioinformatics Society (MCBIOS) Conference"
+  authors: "Wren JD, Dozmorov MG, Toby I, Nanduri B, Homayouni R, Manda P, Thakkar S"
+  journal: "BMC Bioinformatics"
+  date: "2017 Dec 28"
+  year: 2017
+  type: collaborative
+  doi: "10.1186/s12859-017-1887-2"
+  pmid: "29297277"
+
+- title: "Epigenomic annotation-based interpretation of genomic data: from enrichment analysis to machine learning"
+  authors: "Dozmorov MG*"
+  journal: "Bioinformatics"
+  date: "2017 Oct 15"
+  year: 2017
+  type: lead
+  doi: "10.1093/bioinformatics/btx414"
+  pmid: "29028263"
+
+- title: "Identification of breast cancer associated variants that modulate transcription factor binding"
+  authors: "Liu Y, Walavalkar NM, Dozmorov MG, Rich SS, Civelek M, Guertin MJ"
+  journal: "PLoS Genet"
+  date: "2017 Sep 28"
+  year: 2017
+  type: collaborative
+  doi: "10.1371/journal.pgen.1006761"
+  pmid: "28957321"
+
+- title: "Sexually divergent DNA methylation patterns with hippocampal aging"
+  authors: "Masser DR, Hadad N, Porter HL, Mangold CA, Unnikrishnan A, Ford MM, Giles CB, Georgescu C, Dozmorov MG, Wren JD, Richardson A, Stanford DR, Freeman WM"
+  journal: "Aging Cell"
+  date: "2017 Sep 25"
+  year: 2017
+  type: collaborative
+  doi: "10.1111/acel.12681"
+  pmid: "28948711"
+
+- title: "A novel role of astrocyte elevated gene-1 (AEG-1) in regulating nonalcoholic steatohepatitis (NASH)"
+  authors: "Srivastava J, Robertson CL, Ebeid K, Dozmorov M, Rajasekaran D, Mendoza R, Siddiq A, Akiel MA, Jariwala N, Shen XN, Windle JJ, Subler MA, Mukhopadhyay ND, Giashuddin S, Ghosh S, Lai Z, Chen Y, Fisher PB, Salem AK, Sanyal AJ, Sarkar D"
+  journal: "Hepatology"
+  date: "2017 Jun 30"
+  year: 2017
+  type: collaborative
+  doi: "10.1002/hep.29230"
+  pmid: "28437865"
+
+- title: "Bile acids as global regulators of hepatic nutrient metabolism"
+  authors: "Hylemon PB, Takabe K, Dozmorov M, Nagahashi M, Zhou H"
+  journal: "Liver Res"
+  date: "2017 Jun 1"
+  year: 2017
+  type: collaborative
+  doi: "10.1016/j.livres.2017.03.002"
+  pmid: "29123941"
+
+- title: "Effects of DNA Methylation on Progression to Interstitial Fibrosis and Tubular Atrophy in Renal Allograft Biopsies: A Multi-omics Approach"
+  authors: "Bontha SV, Gehrau R, Suh SL, Dumur CI, Dozmorov M, Archer KJ, Maluf DG, Gallon L, Mas VR"
+  journal: "American Journal of Transplantation"
+  date: "2017 May 28"
+  year: 2017
+  type: collaborative
+  doi: "10.1111/ajt.14372"
+  pmid: "28556588"
+
+- title: "Age-associated DNA methylation changes in naive CD4+ T cells suggest an evolving autoimmune epigenotype in aging T cells"
+  authors: "Dozmorov MG, Coit P, Maksimowicz-McKinnon K, Sawalha AH"
+  journal: "Epigenomics"
+  date: "2017"
+  year: 2017
+  type: lead
+  doi: "10.2217/epi-2016-0143"
+  pmid: "28322571"
+
+- title: "Current Developments in Machine Learning Techniques in Biological Data Mining"
+  authors: "Dumancas, GG, Adrianto I, Bello G, Dozmorov M"
+  journal: "Bioinformatics and Biology Insights"
+  date: "2017"
+  year: 2017
+  type: collaborative
+  doi: "10.1177/1177932216687545"
+  pmid: "28469415"
+
+- title: "Analysis of the cancer genome atlas sequencing data reveals novel properties of the human papillomavirus 16 genome in head and neck squamous cell carcinoma"
+  authors: "Nulton TJ, Olex AL, Dozmorov M, Morgan IM, Windle B"
+  journal: "Oncotarget"
+  date: "2017"
+  year: 2017
+  type: collaborative
+  doi: "10.18632/oncotarget.15179"
+  pmid: "28187443"
+
+- title: "Angiopoietin pathway gene expression associated with poor breast cancer survival"
+  authors: "Ramanathan R, Olex AL, Dozmorov M, Bear HD, Fernandez LJ, Takabe K"
+  journal: "Breast Cancer Res Treat"
+  date: "2017"
+  year: 2017
+  type: collaborative
+  doi: "10.1007/s10549-017-4102-2"
+  pmid: "28062977"
+
+- title: "Transcriptional Classification and Functional Characterization of Human Airway Macrophage and Dendritic Cell Subsets"
+  authors: "Patel VI, Booth JL, Duggan ES, Cate S, White VL, Hutchings D, Kovats S, Burian DM, Dozmorov M, Metcalf JP"
+  journal: "J Immunol"
+  date: "2017"
+  year: 2017
+  type: collaborative
+  doi: "10.4049/jimmunol.1600777"
+  pmid: "28031342"
+
+- title: "The role of epigenomics in personalized medicine"
+  authors: "Kronfol MM, Dozmorov MG, Huang R, Slattum PW, McClay JL"
+  journal: "Expert Rev Precis Med Drug Dev"
+  date: "2017"
+  year: 2017
+  type: collaborative
+  doi: "10.1080/23808993.2017.1284557"
+  pmid: "29276780"
+
+- title: "Improving sensitivity of linear regression-based cell type-specific differential expression deconvolution with per-gene vs. global significance threshold"
+  authors: "Glass ER, Dozmorov MG*"
+  journal: "BMC Bioinformatics"
+  date: "2016 Oct 6"
+  year: 2016
+  type: lead
+  doi: "10.1186/s12859-016-1226-z"
+  pmid: "27766949"
+
+- title: "Proceedings of the 2016 MidSouth Computational Biology and Bioinformatics Society (MCBIOS) Conference"
+  authors: "Wren JD, Toby I, Hong H, Nanduri B, Kaundal R, Dozmorov MG, Thakkar S"
+  journal: "BMC Bioinformatics"
+  date: "2016"
+  year: 2016
+  type: collaborative
+  doi: "10.1186/s12859-016-1213-4"
+  pmid: "27766933"
+
+- title: "Expression and methylation data from SLE patient and healthy control blood samples subdivided with respect to ARID3a levels"
+  authors: "Ward JM, Ratliff ML, Dozmorov MG, Wiley G, Guthridge JM, Gaffney PM, James JA, Webb CF"
+  journal: "Data Brief"
+  date: "2016 Aug 31"
+  year: 2016
+  type: collaborative
+  doi: "10.1016/j.dib.2016.08.049"
+  pmid: "27656675"
+
+- title: "Human effector B lymphocytes express ARID3a and secrete interferon alpha"
+  authors: "Ward JM, Ratliff ML, Templeton TD, Dozmorov MG, Wiley G, Guthridge JM, Gaffney PM, James JA, Webb CF"
+  journal: "J Autoimmun"
+  date: "2016 Aug 10"
+  year: 2016
+  type: collaborative
+  doi: "10.1016/j.jaut.2016.08.003"
+  pmid: "27522115"
+
+- title: "Hypomethylation Coordinates Antagonistically with Hypermethylation in Cancer Development: A Case Study of Leukemia"
+  authors: "Kushwaha G, Dozmorov MG, Wren JD, Qui J, Shi H, Xu D"
+  journal: "Hum Genomics"
+  date: "2016 Jul 25"
+  year: 2016
+  type: collaborative
+  doi: "10.1186/s40246-016-0071-5"
+  pmid: "27461342"
+
+- title: "Establishing an analytic pipeline for genome-wide DNA methylation"
+  authors: "Wright ML, Dozmorov MG, Wolen AR, Jackson-Cook C, Starkweather AR, Lyon DE, York TP"
+  journal: "Clinical Epigenetics"
+  date: "2016 Apr 26"
+  year: 2016
+  type: collaborative
+  doi: "10.1186/s13148-016-0212-7"
+  pmid: "27127542"
+
+- title: "Epigenetic reprogramming in naïve CD4+ T cells favors T cell activation and non-Th1 effector T cell immune response as an early event in lupus flares"
+  authors: "Coit P, Dozmorov MG*, Merrill JT, McCune J, Maksimowicz-McKinnon K, Wren JD, Sawalha AH"
+  journal: "Arthritis & Rheumatology"
+  date: "2016 Apr 25"
+  year: 2016
+  type: equal
+  doi: "10.1002/art.39720"
+  pmid: "27111767"
+  note: "Co-first author"
+
+- title: "GenomeRunner web server: Regulatory similarity and differences define the functional impact of SNP sets"
+  authors: "Dozmorov MG*, Cara LR, Giles CB, Wren JD"
+  journal: "Bioinformatics"
+  date: "2016 Apr 1"
+  year: 2016
+  type: lead
+  doi: "10.1093/bioinformatics/btw169"
+  pmid: "27153607"
+
+- title: "Staphylococcal nuclease and tudor domain containing 1 (SND1) promotes hepatocarcinogenesis by inhibiting monoglyceride lipase (MGLL)"
+  authors: "Rajasekaran D, Jariwala N, Gredler R, Robertson CL, Akiel AM, Dozmorov M, Fisher PB, Sarkar D"
+  journal: "J Biol Chem"
+  date: "2016 Mar 20"
+  year: 2016
+  type: collaborative
+  doi: "10.1074/jbc.M116.715359"
+  pmid: "26997225"
+
+- title: "Exploitation of the Apoptosis-Primed State of MYCN-Amplified Neuroblastoma to Develop a Potent and Specific Targeted Therapy Combination"
+  authors: "Ham J, Costa C, Sano R, Lochmann TL, Sennott EM, Patel NU, Dastur A, Gomez-Caraballo M, Krytska K, Hata AN, Floros KV, Hughes MT, Jakubik CT, Heisey DA, Ferrell JT, Bristol ML, March RJ, Yates C, Hicks MA, Nakajima W, Gowda M, Windle BE, Dozmorov MG, Garnett MJ, McDermott U, Harada H, Taylor SM, Morgan IM, Benes CH, Engelman JA, Mossé YP, Faber AC"
+  journal: "Cancer Cell"
+  date: "2016 Feb 8"
+  year: 2016
+  type: collaborative
+  doi: "10.1016/j.ccell.2016.01.002"
+  pmid: "26859456"
+
+- title: "High-density genotyping of immune-related loci identifies new SLE risk variants in individuals with Asian ancestry"
+  authors: "Sun C, Molineros JE, Looger LL, Zhou XJ, Kim K, Okada Y, Ma J, Qi YY, Kim-Howard X, Motghare P, Bhattarai K, Adler A, Bang SY, Lee HS, Kim TH, Kang YM, Suh CH, Chung WT, Park YB, Choe JY, Shim SC, Kochi Y, Suzuki A, Kubo M, Sumida T, Yamamoto K, Lee SS, Kim YJ, Han BG, Dozmorov M, Kaufman KM, Wren JD, Harley JB, Shen N, Chua KH, Zhang H, Bae SC, Nath SK"
+  journal: "Nat Genet"
+  date: "2016 Jan 25"
+  year: 2016
+  type: collaborative
+  doi: "10.1038/ng.3496"
+  pmid: "26808113"
+
+- title: "High density methylation QTL analysis in human blood via next-generation sequencing of the methylated genomic DNA fraction"
+  authors: "McClay JL, Shabalin AA, Dozmorov MG, Adkins DE, Kumar G, Nerella S, Clark SL, Bergen SE, Hultman CM, Magnusson PKE, Sullivan PF, Aberg KA, van den Oord EJ"
+  journal: "Genome Biology"
+  date: "2015 Dec 23"
+  year: 2015
+  type: collaborative
+  doi: "10.1186/s13059-015-0842-7"
+  pmid: "26699738"
+
+- title: "A whole methylome CpG-SNP association study of psychosis in blood and brain tissue"
+  authors: "van den Oord EJ, Clark SL, Xie LY, Shabalin AA, Dozmorov MG, Kumar G, Swedish Schizophrenia Consortium, Vladimirov VI, Magnusson PKE, Aberg KA"
+  journal: "Schizophrenia Bulletin"
+  date: "2015 Dec 9"
+  year: 2015
+  type: collaborative
+  doi: "10.1093/schbul/sbv182"
+  pmid: "26656881"
+
+- title: "Epigenomic functional characterization of genetic susceptibility variants in systemic vasculitis"
+  authors: "Sawalha AH, Dozmorov MG"
+  journal: "J Autoimmun"
+  date: "2015 Oct 19"
+  year: 2015
+  type: collaborative
+  doi: "10.1016/j.jaut.2015.10.002"
+  pmid: "26492816"
+
+- title: "B cell and monocyte contribution to systemic lupus erythematosus identified by cell-type-specific differential expression analysis in RNA-seq data"
+  authors: "Dozmorov MG*, Dominguez N, Bean K, Macwana S, Roberts V, Glass E, James JA, Guthridge JM"
+  journal: "Bioinformatics and Biology Insights"
+  date: "2015 Oct 8"
+  year: 2015
+  type: lead
+  doi: "10.4137/BBI.S29470"
+  pmid: "26512198"
+
+- title: "Detrimental effects of duplicate reads and low complexity regions on RNA- and ChIP-seq data"
+  authors: "Dozmorov MG*, Adrianto I, Giles CB, Glass E, Glenn SB, Montgomery C, Sivils KL, Olson LE, Iwayama T, Freeman WM, Lessard CJ, Wren JD*"
+  journal: "BMC Bioinformatics"
+  date: "2015 Sep 25"
+  year: 2015
+  type: lead
+  doi: "10.1186/1471-2105-16-S13-S10"
+  pmid: "26423047"
+
+- title: "Proceedings of the 2015 MidSouth Computational Biology and Bioinformatics Society (MCBIOS) Conference"
+  authors: "Wren JD, Thakkar S, Homayouni R, Johann DJ, Dozmorov MG"
+  journal: "BMC Bioinformatics"
+  date: "2015 Sep 25"
+  year: 2015
+  type: collaborative
+  doi: "10.1186/1471-2105-16-S13-S1"
+  pmid: "26424691"
+
+- title: "PDGFRalpha signaling drives adipose tissue fibrosis by targeting progenitor cell plasticity"
+  authors: "Iwayama T., Steele C., Yao L., Dozmorov MG, Karamichos D., Wren JD., Olson LE"
+  journal: "Genes Dev"
+  date: "2015 Jun 1"
+  year: 2015
+  type: collaborative
+  doi: "10.1101/gad.260554.115"
+  pmid: "26019175"
+
+- title: "Polycomb Repressive Complex 2 epigenomic signature defines age-associated hypermethylation and gene expression changes"
+  authors: "Dozmorov MG*"
+  journal: "Epigenetics"
+  date: "2015 Apr 16"
+  year: 2015
+  type: lead
+  doi: "10.1080/15592294.2015.1040619"
+  pmid: "25880792"
+
+- title: "Activation of the JAK/STAT pathway in Behcet's disease"
+  authors: "Tulunay A, Dozmorov MG, Ture-Ozdemir F, Yilmaz V, Eksioglu-Demiralp E, Alibaz-Oner F, Ozen G, Wren JD, Saruhan-Direskeneli G, Sawalha AH, Direskeneli H"
+  journal: "Genes Immun"
+  date: "2014 Nov 20"
+  year: 2014
+  type: collaborative
+  doi: "10.1038/gene.2014.64"
+  pmid: "25410656"
+
+- title: "Differential effects of selective frankincense (Ru Xiang) essential oil versus non-selective sandalwood (Tan Xiang) essential oil on cultured bladder cancer cells: a microarray and bioinformatics study"
+  authors: "Dozmorov MG, Yang Q, Wu W, Wren J, Suhail MM, Woolley CL, Young DG, Fung KM, Lin HK"
+  journal: "Chin Med"
+  date: "2014 Jul 2"
+  year: 2014
+  type: lead
+  doi: "10.1186/1749-8546-9-18"
+  pmid: "25006348"
+
+- title: "Proceedings of the 2014 MidSouth Computational Biology and Bioinformatics Society (MCBIOS) Conference"
+  authors: "Wren JD, Dozmorov MG, Burian D, Perkins A, Zhang C, Hoyt P, Kaundal R"
+  journal: "BMC Bioinformatics"
+  date: "2014"
+  year: 2014
+  type: collaborative
+  doi: "10.1186/1471-2105-15-S11-I1"
+  pmid: "25350879"
+
+- title: "Epigenomic elements enriched in the promoters of autoimmunity susceptibility genes"
+  authors: "Dozmorov MG*, Wren JD, Alarcón-Riquelme ME"
+  journal: "Epigenetics"
+  date: "2013 Nov 8"
+  year: 2013
+  type: lead
+  doi: "10.4161/epi.27021"
+  pmid: "24213554"
+
+- title: "Systematic classification of non-coding RNAs by epigenomic similarity"
+  authors: "Dozmorov MG*, Giles CB, Koelsch KA, Wren JD*"
+  journal: "BMC Bioinformatics"
+  date: "2013 Oct 9"
+  year: 2013
+  type: lead
+  doi: "10.1186/1471-2105-14-S14-S2"
+  pmid: "24267974"
+  note: "Best paper, MCBIOS X conference"
+
+- title: "Proceedings of the 2013 MidSouth Computational Biology and Bioinformatics Society (MCBIOS) Conference"
+  authors: "Wren JD, Dozmorov MG, Burian D, Kaundal R, Perkins A, Perkins E, Kupfer DM, Springer GK"
+  journal: "BMC Bioinformatics"
+  date: "2013 Oct 9"
+  year: 2013
+  type: collaborative
+  doi: "10.1186/1471-2105-14-S14-S1"
+  pmid: "24267415"
+
+- title: "mirCoX: A database of miRNA-mRNA expression correlations derived from RNA-seq meta-analysis"
+  authors: "Giles CB, Girija-Devi R, Dozmorov MG, Wren JD"
+  journal: "BMC Bioinformatics"
+  date: "2013 Oct 9"
+  year: 2013
+  type: collaborative
+  doi: "10.1186/1471-2105-14-S14-S17"
+  pmid: "24267917"
+
+- title: "Variants at multiple loci implicated in both innate and adaptive immune responses are associated with Sjögren's syndrome"
+  authors: "Lessard CJ, Li H, Adrianto I, Ice JA, Rasmussen A, Grundahl KM, Kelly JA, Dozmorov MG, Miceli-Richard C, Bowman S, Lester S, Eriksson P, Eloranta ML, Brun JG, Gøransson LG, Harboe E, Guthridge JM, Kaufman KM, Kvarnström M, Jazebi H, Graham DS, Grandits ME, Nazmul-Hossain AN, Patel K, Adler AJ, Maier-Moore JS, Farris AD, Brennan MT, Lessard JA, Chodosh J, Gopalakrishnan R, Hefner KS, Houston GD, Huang AJ, Hughes PJ, Lewis DM, Radfar L, Rohrer MD, Stone DU, Wren JD, Vyse TJ, Gaffney PM, James JA, Omdal R, Wahren-Herlenius M, Illei GG, Witte T, Jonsson R, Rischmueller M, Rönnblom L, Nordmark G, Ng WF; for UK Primary Sjögren's Syndrome Registry, Mariette X, Anaya JM, Rhodus NL, Segal BM, Scofield RH, Montgomery CG, Harley JB, Sivils KL"
+  journal: "Nat Genet"
+  date: "2013 Oct 6"
+  year: 2013
+  type: collaborative
+  doi: "10.1038/ng.2792"
+  pmid: "24097067"
+
+- title: "Fucosyltransferase VII improves the function of selectin ligands on cord blood hematopoietic stem cells"
+  authors: "Wan X, Sato H, Miyaji H, McDaniel JM, Wang Y, Kaneko E, Gibson B, Mehta JP, Dozmorov M, Miller LP, Goodman J, Sun Z, Xia L"
+  journal: "Glycobiology"
+  date: "2013 Jul 29"
+  year: 2013
+  type: collaborative
+  doi: "10.1093/glycob/cwt055"
+  pmid: "23899669"
+
+- title: "Suppression and Activation of the Malignant Phenotype by Extracellular Matrix in Xenograft Models of Bladder Cancer: A Model for Tumor Cell Dormancy"
+  authors: "Hurst RE, Hauser PJ, Kyker KD, Heinlen JE, Hodde JP, Hiles MC, Kosanke SD, Dozmorov M, Ihnat MA"
+  journal: "PLoS One"
+  date: "2013 May 24"
+  year: 2013
+  type: collaborative
+  doi: "10.1371/journal.pone.0064181"
+  pmid: "23717563"
+
+- title: "Genome-wide DNA methylation study suggests epigenetic accessibility and transcriptional poising of interferon-regulated genes in naïve CD4+ T cells from lupus patients"
+  authors: "Coit P, Jeffries M, Altorok N, Dozmorov MG, Koelsch KA, Wren JD, Merrill JT, McCune WJ, Sawalha AH"
+  journal: "J Autoimmun"
+  date: "2013 Apr 24"
+  year: 2013
+  type: collaborative
+  doi: "10.1016/j.jaut.2013.04.003"
+  pmid: "23623029"
+
+- title: "Functional characterization of the MECP2/IRAK1 lupus risk haplotype in human T cells and a human MECP2 transgenic mouse"
+  authors: "Koelsch KA, Webb R, Jeffries M, Dozmorov MG, Frank MB, Guthridge JM, James JA, Wren JD, Sawalha AH"
+  journal: "J Autoimmun"
+  date: "2013 Mar 14"
+  year: 2013
+  type: collaborative
+  doi: "10.1016/j.jaut.2012.12.012"
+  pmid: "23428850"
+
+- title: "Proceedings of the 2012 MidSouth Computational Biology and Bioinformatics Society (MCBIOS) conference"
+  authors: "Wren JD, Dozmorov MG, Burian D, Kaundal R, Bridges S, Kupfer DM"
+  journal: "BMC Bioinformatics"
+  date: "2012 Sep 11"
+  year: 2012
+  type: collaborative
+  doi: "10.1186/1471-2105-13-S15-S1"
+  pmid: "23046182"
+
+- title: "Fine mapping and conditional analysis identify a new mutation in the autoimmunity susceptibility gene BLK that leads to reduced half-life of the BLK protein"
+  authors: "Delgado-Vega AM, Dozmorov MG*, Quirós MB, Wu YY, Martínez-García B, Kozyrev SV, Frostegård J, Truedsson L, de Ramón E, González-Escribano MF, Ortego-Centeno N, Pons-Estel BA, D'Alfonso S, Sebastiani GD, Witte T, Lauwerys BR, Endreffy E, Kovács L, Vasconcelos C, da Silva BM, Wren JD, Martin J, Castillejo-López C, Alarcón-Riquelme ME"
+  journal: "Ann Rheum Dis"
+  date: "2012 Jul 7"
+  year: 2012
+  type: equal
+  doi: "10.1136/annrheumdis-2011-200987"
+  pmid: "22696686"
+  note: "Co-first author"
+
+- title: "The curcuminoid CLEFMA selectively induces cell death in H441 lung adenocarcinoma cells via oxidative stress"
+  authors: "Sahoo K, Dozmorov MG, Anant S, Awasthi V"
+  journal: "Invest New Drugs"
+  date: "2012 Apr 12"
+  year: 2012
+  type: collaborative
+  doi: "10.1007/s10637-010-9610-4"
+  pmid: "21181232"
+
+- title: "GenomeRunner: automating genome exploration"
+  authors: "Dozmorov MG*, Cara LR, Giles CB, Wren JD*"
+  journal: "Bioinformatics"
+  date: "2012 Feb 1"
+  year: 2012
+  type: lead
+  doi: "10.1093/bioinformatics/btr666"
+  pmid: "22155868"
+
+- title: "High-throughput processing and normalization of one-color microarrays for transcriptional meta-analyses"
+  authors: "Dozmorov MG, Wren JD"
+  journal: "BMC Bioinformatics"
+  date: "2011 Oct 18"
+  year: 2011
+  type: lead
+  doi: "10.1186/1471-2105-12-S10-S2"
+  pmid: "22166002"
+
+- title: "Predicting gene ontology from a global meta-analysis of 1-color microarray experiments"
+  authors: "Dozmorov MG, Giles CB, Wren JD"
+  journal: "BMC Bioinformatics"
+  date: "2011 Oct 18"
+  year: 2011
+  type: lead
+  doi: "10.1186/1471-2105-12-S10-S14"
+  pmid: "22166114"
+
+- title: "Proceedings of the 2011 MidSouth Computational Biology and Bioinformatics Society (MCBIOS) conference"
+  authors: "Wren JD, Kupfer DM, Perkins EJ, Bridges S, Winters-Hilt S, Dozmorov MG, Braga-Neto U"
+  journal: "BMC Bioinformatics"
+  date: "2011 Oct 18"
+  year: 2011
+  type: collaborative
+  doi: "10.1186/1471-2105-12-S10-S1"
+  pmid: "22165918"
+
+- title: "Genome-wide DNA methylation patterns in CD4+ T cells from patients with systemic lupus erythematosus"
+  authors: "Jeffries MA, Dozmorov M, Tang Y, Merrill JT, Wren JD, Sawalha AH"
+  journal: "Epigenetics"
+  date: "2011 May 6"
+  year: 2011
+  type: collaborative
+  doi: "10.4161/epi.6.5.15374"
+  pmid: "21436623"
+
+- title: "System level changes in gene expression in maturing bladder mucosa"
+  authors: "Dozmorov M, Stone R 2nd, Clifford JL, Sabichi AL, Engles CD, Hauser PJ, Culkin DJ, Hurst RE"
+  journal: "J Urol"
+  date: "2011"
+  year: 2011
+  type: lead
+  doi: "10.1016/j.juro.2010.12.101"
+  pmid: "21421225"
+
+- title: "Elevated AKR1C3 expression promotes prostate cancer cell survival and prostate cell-mediated endothelial cell tube formation:  implications for prostate cancer progression"
+  authors: "Dozmorov MG, Azzarello JT, Wren JD, Fung KM, Yang Q, Davis JS, Hurst RE, Culkin DJ, Penning TM, Lin HK"
+  journal: "BMC Cancer"
+  date: "2010 Dec 6"
+  year: 2010
+  type: lead
+  doi: "10.1186/1471-2407-10-672"
+  pmid: "21134280"
+
+- title: "A comprehensive and universal method for assessing the performance of differential gene expression analyses"
+  authors: "Dozmorov MG, Guthridge JM, Hurst RE, Dozmorov IM"
+  journal: "PLoS One"
+  date: "2010 Sep 9"
+  year: 2010
+  type: lead
+  doi: "10.1371/journal.pone.0012657"
+  pmid: "20844739"
+
+- title: "From Microarray to Biology"
+  authors: "Dozmorov MG, Hurst RE"
+  journal: "Systems Biology for Signaling Networks, Chapter 4 (Springer)"
+  date: "2010"
+  year: 2010
+  type: chapter
+  doi: "10.1007/978-1-4419-5797-9_4"
+
+- title: "Gene expression profiling of human alveolar macrophages infected by B. anthracis spores demonstrates TNF-alpha and NF-kappab are key components of the innate immune response to the pathogen"
+  authors: "Dozmorov M, Wu W, Chakrabarty K, Booth JL, Hurst RE, Coggeshall KM, Metcalf JP"
+  journal: "BMC Infect Dis"
+  date: "2009 Sep 10"
+  year: 2009
+  type: lead
+  doi: "10.1186/1471-2334-9-152"
+  pmid: "19744333"
+
+- title: "Unique patterns of molecular profiling between human prostate cancer LNCaP and PC-3 cells"
+  authors: "Dozmorov MG, Hurst RE, Culkin DJ, Kropp BP, Frank MB, Osban J, Penning TM, Lin HK"
+  journal: "Prostate"
+  date: "2009 Jul 1"
+  year: 2009
+  type: lead
+  doi: "10.1002/pros.20960"
+  pmid: "19343732"
+
+- title: "Persistent LTP without triggered protein synthesis"
+  authors: "Abbas AK, Dozmorov M, Li R, Huang FS, Hellberg F, Danielson J, Tian Y, Ekström J, Sandberg M, Wigström H"
+  journal: "Neurosci Res"
+  date: "2009 Jan 11"
+  year: 2009
+  type: collaborative
+  doi: "10.1016/j.neures.2008.10.008"
+  pmid: "19013486"
+
+- title: "From microarray to biology: an integrated experimental, statistical and in silico analysis of how the extracellular matrix modulates the phenotype of cancer cells"
+  authors: "Dozmorov MG, Kyker KD, Hauser PJ, Saban R, Buethe DD, Dozmorov I, Centola MB, Culkin DJ, Hurst RE"
+  journal: "BMC Bioinformatics"
+  date: "2008 Aug 12"
+  year: 2008
+  type: lead
+  doi: "10.1186/1471-2105-9-S9-S4"
+  pmid: "18793468"
+
+- title: "Abnormal expression of differentiation related proteins and proteoglycan core proteins in the urothelium of patients with interstitial cystitis"
+  authors: "Hauser PJ, Dozmorov MG, Bane BL, Slobodov G, Culkin DJ, Hurst RE"
+  journal: "J Urol"
+  date: "2008 Feb"
+  year: 2008
+  type: collaborative
+  doi: "10.1016/j.juro.2007.09.022"
+  pmid: "18082196"
+
+- title: "Systems biology approach for mapping the response of human urothelial cells to infection by Enterococcus faecalis"
+  authors: "Dozmorov MG, Kyker KD, Saban R, Shankar N, Baghdayan AS, Centola MB, Hurst RE"
+  journal: "BMC Bioinformatics"
+  date: "2007 Nov 1"
+  year: 2007
+  type: lead
+  doi: "10.1186/1471-2105-8-S7-S2"
+  pmid: "18047719"
+
+- title: "Differentially expressed gene networks in cultured smooth muscle cells from normal and neuropathic bladder"
+  authors: "Dozmorov MG, Kropp BP, Hurst RE, Cheng EY, Lin HK"
+  journal: "J Smooth Muscle Res"
+  date: "2007 Apr"
+  year: 2007
+  type: lead
+  doi: "10.1540/jsmr.43.55"
+  pmid: "17598958"
+
+- title: "5alpha-androstane-3alpha,17beta-diol selectively activates the canonical PI3K/AKT pathway: a bioinformatics-based evidence for androgen-activated cytoplasmic signaling"
+  authors: "Dozmorov MG, Yang Q, Matwalli A, Hurst RE, Culkin DJ, Kropp BP, Lin HK"
+  journal: "Genomic Med"
+  date: "2007"
+  year: 2007
+  type: lead
+  doi: "10.1007/s11568-008-9018-9"
+  pmid: "18923939"
+
+- title: "Proteome-level display by 2-dimensional chromatography of extracellular matrix-dependent modulation of the phenotype of bladder cancer cells"
+  authors: "Hurst RE, Kyker KD, Dozmorov MG, Takemori N, Singh A, Matsumoto H, Saban R, Betgovargez E, Simonian MH"
+  journal: "Proteome Sci"
+  date: "2006 Jun 2"
+  year: 2006
+  type: collaborative
+  doi: "10.1186/1477-5956-4-13"
+  pmid: "16749926"
+
+- title: "Contribution of AMPA and NMDA receptors to early and late phases of LTP in hippocampal slices"
+  authors: "Dozmorov MG, Li R, Abbas AK, Hellberg F, Farre C, Huang FS, Jilderos B, Wigström H"
+  journal: "Neurosci Res"
+  date: "2006 Jun"
+  year: 2006
+  type: lead
+  doi: "10.1016/j.neures.2006.03.001"
+  pmid: "16678928"
+
+- title: "Analysis of the interaction of extracellular matrix and phenotype of bladder cancer cells"
+  authors: "Dozmorov MG, Kyker KD, Saban R, Knowlton N, Dozmorov I, Centola MB, Hurst RE"
+  journal: "BMC Cancer"
+  date: "2006 Jan 13"
+  year: 2006
+  type: lead
+  doi: "10.1186/1471-2407-6-12"
+  pmid: "16412233"
+
+- title: "Slowly developing depression of N-methyl-D-aspartate receptor mediated responses in young rat hippocampi"
+  authors: "Dozmorov M, Li R, Xu HP, Jilderos B, Wigström H"
+  journal: "BMC Neurosci"
+  date: "2004 Aug 3"
+  year: 2004
+  type: lead
+  doi: "10.1186/1471-2202-5-26"
+  pmid: "15285786"
+
+- title: "Characterization of NMDA induced depression in rat hippocampus: involvement of AMPA and NMDA receptors"
+  authors: "Li R, Dozmorov MG, Hellberg F, Tian Y, Jilderos B, Wigström H"
+  journal: "Neurosci Lett"
+  date: "2004 Mar 4"
+  year: 2004
+  type: collaborative
+  doi: "10.1016/j.neulet.2003.11.004"
+  pmid: "15036581"
+
+- title: "Active decay of composite excitatory postsynaptic potentials in hippocampal slices from young rats"
+  authors: "Dozmorov M, Niu YP, Xu HP, Xiao MY, Li R, Sandberg M, Wigström H"
+  journal: "Brain Res"
+  date: "2003 May 23"
+  year: 2003
+  type: lead
+  doi: "10.1016/s0006-8993(03)02536-8"
+  pmid: "12729952"
+
+- title: "Comparing fluctuations of synaptic responses mediated via AMPA and NMDA receptor channels--implications for synaptic plasticity"
+  authors: "Xiao MY, Niu YP, Dozmorov MG, Wigström H"
+  journal: "Biosystems"
+  date: "2001 Sep"
+  year: 2001
+  type: collaborative
+  doi: "10.1016/s0303-2647(01)00136-8"
+  pmid: "11595318"

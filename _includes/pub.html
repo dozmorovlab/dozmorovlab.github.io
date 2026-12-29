@@ -1,0 +1,10 @@
+{%- assign p = include.pub -%}
+{%- capture href -%}{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}https://pubmed.ncbi.nlm.nih.gov/{{ p.pmid }}/{% endif %}{%- endcapture -%}
+<li class="pub" data-type="{{ p.type }}"{% if p.preprint %} data-preprint{% endif %}>
+  <p class="pub-title"><a href="{{ href }}">{{ p.title }}</a></p>
+  <p class="pub-authors">{{ p.authors | escape | replace: "Dozmorov MG", "@1@" | replace: "Dozmorov M", "@2@" | replace: "@1@", "<b>Dozmorov MG</b>" | replace: "@2@", "<b>Dozmorov M</b>" }}</p>
+  <p class="pub-meta"><cite>{{ p.journal }}</cite> <span>{{ p.date }}</span>{% if p.preprint %} <span class="tag">Preprint</span>{% endif %}{% if p.note %} <span class="tag">{{ p.note }}</span>{% endif %}
+    {% if p.pmid %}<a href="https://pubmed.ncbi.nlm.nih.gov/{{ p.pmid }}/">PubMed</a>{% endif %}
+    {% for l in p.links %}<a href="{{ l.url }}">{{ l.name }}</a>
+    {% endfor %}{% if include.badge and p.doi %}<span data-badge-type="4" data-doi="{{ p.doi }}" data-hide-no-mentions="true" class="altmetric-embed"></span>{% endif %}</p>
+</li>

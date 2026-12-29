@@ -1,0 +1,61 @@
+# Newest first. `photo` is a file in media/people; leave it out to show initials.
+- name: My (Jasmine) Nguyen, Ph.D.
+  photo: nguyenm212-sq.jpg
+  role: Ph.D. student in Biostatistics, 2023–2026
+  links:
+    - { name: GitHub, url: "https://github.com/hamy12398" }
+    - { name: LinkedIn, url: "https://www.linkedin.com/in/my-nguyen-90a290129" }
+- name: Jonathan Ogata, M.S.
+  photo: Jonathan_Ogata.jpeg
+  role: Bioinformatics intern, 2022–2023
+  next: "First job: Henry M. Jackson Foundation for the Advancement of Military Medicine"
+  links:
+    - { name: GitHub, url: "https://github.com/The-Hungry-Caterpillar" }
+    - { name: LinkedIn, url: "https://www.linkedin.com/in/jonathan-ogata/" }
+- name: Maggie Marshall
+  photo: MaggieMarshall.jpg
+  role: M.S. student and Senior Research Assistant, 2021–2022
+  next: "First job: Bioinformatics Analyst, PetDx"
+  links:
+    - { name: GitHub, url: "https://github.com/magmarshh" }
+    - { name: LinkedIn, url: "https://www.linkedin.com/in/maggie-marshall-03188115b/" }
+- name: Tyler Steele, Ph.D.
+  photo: TylerSteele.jpg
+  role: Postdoctoral fellow, 2020–2021
+  links:
+    - { name: GitHub, url: "https://github.com/twesteele" }
+- name: Spiro Stilianoudakis, Ph.D.
+  photo: SpiroStilianoudakis.jpg
+  role: Ph.D. student in Biostatistics, 2018–2021
+  next: "First job: Scientist, Procter & Gamble"
+  links:
+    - { name: GitHub, url: "https://github.com/stilianoudakis" }
+- name: Katarzyna Tyc, Ph.D.
+  photo: KatarzynaTyc.jpg
+  role: Postdoctoral fellow, 2019–2020
+  next: "Now: Assistant Professor, Department of Biostatistics, VCU"
+  links:
+    - { name: GitHub, url: "https://github.com/kmt555" }
+    - { name: Google Scholar, url: "https://scholar.google.com/citations?user=IrDcxXMAAAAJ&hl=en" }
+    - { name: LinkedIn, url: "https://www.linkedin.com/in/katarzynatyc/" }
+- name: Kellen Cresswell, Ph.D.
+  photo: KellenCresswell.jpg
+  role: Ph.D. student in Biostatistics, 2017–2019
+  next: "First job: Scientist, Procter & Gamble"
+  links:
+    - { name: GitHub, url: "https://github.com/cresswellkg" }
+    - { name: LinkedIn, url: "https://www.linkedin.com/in/kellen-cresswell/" }
+- name: John Stansfield, Ph.D.
+  photo: JohnStansfield.jpg
+  role: Ph.D. student in Biostatistics, 2016–2019
+  next: "First job: Manager, Nonclinical Biostatistics, Pfizer"
+  links:
+    - { name: GitHub, url: "https://github.com/jstansfield0" }
+    - { name: LinkedIn, url: "https://www.linkedin.com/in/john-stansfield-4a660a179/" }
+- name: Edmund Glass, Ph.D.
+  initials: EG
+  role: Ph.D. student in Biostatistics, 2014–2016
+  next: "First job: Scientist, PharPoint Research Inc."
+  links:
+    - { name: GitHub, url: "https://github.com/ERGlass" }
+    - { name: LinkedIn, url: "https://www.linkedin.com/in/edmundglass/" }

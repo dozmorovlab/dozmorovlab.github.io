@@ -1,0 +1,30 @@
+---
+title: Software
+permalink: /software.html
+description: "Open-source software from the Dozmorov Lab: R/Bioconductor packages and Python tools for Hi-C, TADs, epigenomics, and genome annotation."
+lede: "We release our methods as free, open-source software, mostly as R packages on <a href=\"https://www.bioconductor.org\">Bioconductor</a>. Source code is on <a href=\"https://github.com/dozmorovlab\">GitHub</a>."
+---
+<div class="wrap">
+  <div class="install">
+    <p>Install any Bioconductor package from R:</p>
+    <pre data-scroll><code>if (!require("BiocManager", quietly = TRUE)) install.packages("BiocManager")
+BiocManager::install("multiHiCcompare")</code></pre>
+  </div>
+  {% for g in site.data.software %}
+  <section class="software-group">
+    <div class="group-head">
+      <h2>{{ g.group }}</h2>
+      <p>{{ g.intro }}</p>
+    </div>
+    <ul class="plain packages">
+      {% for s in g.items %}
+      <li>
+        <h3><a href="{{ s.links[0].url }}">{{ s.name }}</a> <span class="kind">{{ s.kind }}</span></h3>
+        <p>{{ s.desc }}</p>
+        <p class="links">{% for l in s.links %}<a href="{{ l.url }}">{{ l.name }}</a> {% endfor %}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>
