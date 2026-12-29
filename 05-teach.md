@@ -3,29 +3,36 @@ layout: page
 title: Teaching
 group: navigation
 permalink: "teaching.html"
+description: "Graduate courses and workshops in biostatistics, genomics, and deep learning taught by Mikhail Dozmorov at Virginia Commonwealth University."
 ---
 {% include JB/setup %}
 
-- **Biostatistical computing with R**, BIOS524, Instructor/Course director. This course is an introduction to R programming. It covers R fundamentals and statistical functions, R packages, data management/manipulation and plotting using Tidyverse, reproducible research with GitHub, interactive apps with Shiny. [2020](https://bios524-biostatistical-computing-r.netlify.app/), [2021](https://bios524-r-2021.netlify.app/), [2022](https://bios524-r-2022.netlify.app/), [2023](https://bios524-r-2023.netlify.app/)
+# Teaching
 
-- **Cancer Bioinformatics**, BIOS691, Instructor/Course director. This 3-credit hour course provides an introduction to genomics, sequencing technologies, data analysis. [2021](https://bios691-cancer-bioinformatics.netlify.app/)
+## Courses
 
-- **Deep learning with R**, BIOS691, Instructor/Course director. This 1-credit hour course is an introduction to deep learning theory and practice. It will cover the basics of neural network architectures, main statistical concepts behind training neural networks, and implementation aspects. The main focus will be on programming deep neural networks using TensorFlow and its Keras front-end in R, although the knowledge will also be useful for Python practitioners. [2020](https://bios691-deep-learning-r.netlify.app/), [2025](https://bios691-deep-learning-r-2025.netlify.app)
+Graduate courses in the Department of Biostatistics, VCU. Course materials are freely available online.
 
-- **Reproducible research tools**, BIOS691, Summer 2016-18,	Instructor/Course director. This 1-credit hour course introduces the fundamental concepts in computational reproducible research. Through lectures and hands-on exercises students learn best practices of statistical data analysis and programming. [2018](https://mdozmorov.github.io/BIOS691.2018/)
+- **Statistical Methods for High-throughput Genomic Data I, II**, BIOS658 (formerly BIOS567) and BIOS668, Fall/Spring 2016-18 and 2025-26, Instructor/Course director. This two-part sequence of 3-credit-hour courses explains basic concepts of statistical genomics, from microarray and sequencing technologies through statistical methods for high-dimensional data analysis. Topics include R/Bioconductor programming, QC, normalization, differential expression analysis, dimensionality reduction, clustering, genomic alignment, variant calling, microRNA-seq, bulk and single-cell RNA-seq, ChIP-seq, methylation, microbial genomics, and chromatin conformation capture data analysis. Part I: [2017](https://mdozmorov.github.io/BIOS567.2017/), [2025](https://bios658-2025.netlify.app/). Part II: [2018](https://mdozmorov.github.io/BIOS668.2018/), [2026](https://bios668-2026.netlify.app/)
 
-- **Statistical Methods for High-throughput Genomic Data I, II**,	BIOS567/BIOS668, Fall/Spring 2016-18, Instructor/Course director. These two-parts 3-credit hour courses explain basic statistical genomics concepts, from microarray- and sequencing technologies through statistical methods for high-dimensional data analysis. Topics include R/Bioconductor programming, QC, normalization, differential expression analysis, dimensionality reduction, clustering, genomic alignment, variant calling, microRNA-seq, bulk and single-cell RNA-seq, ChIP-seq, methylation, microbial genomics, chromatin conformation capture data analysis. [2017 part I](https://mdozmorov.github.io/BIOS567.2017/), [2018 part II](https://mdozmorov.github.io/BIOS668.2018/), [2025 part I](https://bios658-2025.netlify.app/), [2026 part II](https://bios668-2026.netlify.app/)
+- **Deep learning with R**, BIOS691, 2020, 2025, Instructor/Course director. This 1-3 credit-hour course is an introduction to deep learning theory and practice. It covers the basics of neural network architectures, main statistical concepts behind training neural networks, and implementation aspects. The main focus is on programming deep neural networks using TensorFlow and its Keras front-end in R, although the knowledge is also useful for Python practitioners. [2020](https://bios691-deep-learning-r.netlify.app/), [2025](https://bios691-deep-learning-r-2025.netlify.app/)
+
+- **Biostatistical computing with R**, BIOS524, 2020-24, Instructor/Course director. This course is an introduction to R programming. It covers R fundamentals and statistical functions, R packages, data management/manipulation and plotting using Tidyverse, reproducible research with GitHub, and interactive apps with Shiny. [2020](https://bios524-biostatistical-computing-r.netlify.app/), [2021](https://bios524-r-2021.netlify.app/), [2022](https://bios524-r-2022.netlify.app/), [2023](https://bios524-r-2023.netlify.app/)
+
+- **Cancer Bioinformatics**, BIOS691, Spring 2021, Instructor/Course director. This 3-credit-hour course provides an introduction to genomics, sequencing technologies, and data analysis. [2021](https://bios691-cancer-bioinformatics.netlify.app/)
+
+- **Reproducible research tools**, BIOS691, Summer 2016-18, Instructor/Course director. This 1-credit-hour course introduces the fundamental concepts of computational reproducible research. Through lectures and hands-on exercises, students learn best practices of statistical data analysis and programming. [2018](https://mdozmorov.github.io/BIOS691.2018/)
 
 ## Workshops and invited lectures
 
-- **preciseTADWorkshop**, Methods for transforming the identification of boundaries that demarcate Topologically Associating Domains (TADs) - referred to as TAD-calling - into a supervised machine learning framework. [Workshop website](https://dozmorovlab.github.io/preciseTADworkshop/), [GitHub](https://github.com/dozmorovlab/preciseTADworkshop), [Docker](https://hub.docker.com/r/stilianoudakis/precisetadworkshop), [Slides](https://stilianoudakis.github.io/slides_preciseTADworkshop/#1)
+- **preciseTADWorkshop**, Fall 2020. Methods for transforming the identification of boundaries that demarcate topologically associating domains (TADs) - referred to as TAD-calling - into a supervised machine learning framework. [Workshop website](https://dozmorovlab.github.io/preciseTADworkshop/), [GitHub](https://github.com/dozmorovlab/preciseTADworkshop), [Docker](https://hub.docker.com/r/stilianoudakis/precisetadworkshop), [Slides](https://stilianoudakis.github.io/slides_preciseTADworkshop/#1)
 
-- **HiCcompareWorkshop**, Detection of Differentially Interacting Chromatin Regions From Multiple Hi-C Datasets. This workshop introduces methods for the comparative (aka differential) analysis of the three-dimensional (3D) structure of the genome using data generated by high-throughput chromatin conformation capture (Hi-C) technologies. [Workshop website](https://mdozmorov.github.io/HiCcompareWorkshop/), [GitHub](https://github.com/mdozmorov/HiCcompareWorkshop), [Docker](https://hub.docker.com/repository/docker/mdozmorov/hiccompareworkshop), [Slides](https://mdozmorov.github.io/Talk_HiCcompare/index.html)
+- **HiCcompareWorkshop**, Summer 2020. Detection of differentially interacting chromatin regions from multiple Hi-C datasets. This workshop introduces methods for the comparative (aka differential) analysis of the three-dimensional (3D) structure of the genome using data generated by high-throughput chromatin conformation capture (Hi-C) technologies. [Workshop website](https://mdozmorov.github.io/HiCcompareWorkshop/), [GitHub](https://github.com/mdozmorov/HiCcompareWorkshop), [Docker](https://hub.docker.com/r/mdozmorov/hiccompareworkshop), [Slides](https://mdozmorov.github.io/Talk_HiCcompare/index.html)
 
-- **Molecular Biology Genetics and Epigenetics in Psychiatry**,	PSYCH691, Spring 2017,	Guest lecturer. RNA-seq technology, data analysis and interpretation
+- **Molecular Biology, Genetics and Epigenetics in Psychiatry**, PSYCH691, 2017-24, Guest lecturer. RNA-seq technology, data analysis and interpretation
 
-- **Advanced Human Genetics**, HGEN502, Fall/Spring 2017-19,	Guest lecturer. RNA-seq technology, data analysis and interpretation
+- **Advanced Human Genetics**, HGEN502, 2017-24, Guest lecturer. RNA-seq technology, data analysis and interpretation
 
-- **Bioinformatics 101**,	Seminar series, Fall 2015-18,	Instructor. This series of 10 lectures include introductory topics on bioinformatics. Topics taught include statistics of enrichment analysis, RNA- and ChIP-seq, methylation technology and analysis, reproducible research.
+- **Bioinformatics 101**, Seminar series, Fall 2015-18, Instructor. This series of 10 lectures covered introductory topics in bioinformatics, including statistics of enrichment analysis, RNA- and ChIP-seq, methylation technology and analysis, and reproducible research.
 
-- **Microarray data analysis using R/Bioconductor**,	Workshop, Winter 2013,	Instructor. This 4-day workshop provided in-depth hands-on learning of practical aspects of microarray data analysis and interpretation using R/Bioconductor. Place: Trivandrum, India. [Course material](https://github.com/mdozmorov/ci-workshop)
+- **Microarray data analysis using R/Bioconductor**, Workshop, Winter 2013, Instructor. This 4-day workshop provided in-depth hands-on learning of practical aspects of microarray data analysis and interpretation using R/Bioconductor. Place: Trivandrum, India. [Course material](https://github.com/mdozmorov/ci-workshop)

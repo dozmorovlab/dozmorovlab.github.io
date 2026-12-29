@@ -63,3 +63,29 @@
   background: #57A957;
   border: 1px solid #4c964d;
   color: #FFF; }
+
+/* Headings: one scale for all pages */
+.content h1 { font-size: 30px; }
+.content h2 { font-size: 22px; margin-top: 24px; }
+.content li { margin-bottom: 8px; }
+
+/* Members page */
+.member {
+  overflow: hidden;
+  margin-bottom: 24px; }
+
+.member img {
+  float: left;
+  width: 100px;
+  height: 100px;
+  margin-right: 16px;
+  object-fit: cover;
+  object-position: center 20%; }
+
+.member p {
+  overflow: hidden;
+  margin: 0; }
+
+@media (max-width: 767px) {
+  .navbar .nav { float: none; clear: both; }
+  .navbar .nav > li > a { padding: 8px; } }
