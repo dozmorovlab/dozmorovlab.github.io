@@ -192,7 +192,9 @@ code { font-family: var(--mono); }
 .software-group { display: grid; grid-template-columns: 4fr 9fr; gap: 16px 56px; margin-bottom: 40px; padding-top: 28px; border-top: 1px solid var(--line); }
 .group-head p { color: var(--slate); }
 .packages { margin: 0; }
-.packages li { margin-bottom: 28px; }
+.packages li { display: flex; gap: 24px; align-items: flex-start; margin-bottom: 32px; }
+.packages .thumb { flex: none; width: 232px; margin-top: 4px; }
+.thumb img { display: block; width: 100%; height: auto; border-radius: 4px; }
 .packages h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; margin-bottom: .2em; }
 .packages p { margin-bottom: .2em; }
 .kind { color: var(--slate); font-size: 1rem; font-weight: 400; }
@@ -246,6 +248,8 @@ code { font-family: var(--mono); }
   .areas { grid-template-columns: 1fr; gap: 40px; }
   .site-header ul { gap: 0 20px; }
   .year { grid-template-columns: 1fr; }
+  .packages li { flex-direction: column; gap: 10px; }
+  .packages .thumb { width: 100%; max-width: 300px; }
   .year > h2 { position: static; }
   .pi { grid-template-columns: 1fr; }
   .pi img { max-width: 220px; }

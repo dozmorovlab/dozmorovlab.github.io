@@ -1,8 +1,11 @@
 # Groups appear in this order on the Software page.
+# image: file name, without extension, of assets/img/software/NAME.png (1200x627, for sharing)
+# and assets/img/software/thumbs/NAME.webp (480x251, shown on the page). Leave it out if there is none.
 - group: 3D genome analysis
   intro: Normalize, compare, and segment Hi-C and single-cell Hi-C contact maps.
   items:
     - name: HiCcompare
+      image: HiCcompare
       kind: Bioconductor
       desc: Joint normalization and differential analysis of pairs of Hi-C chromatin interaction matrices.
       links:
@@ -10,6 +13,7 @@
         - { name: GitHub, url: "https://github.com/dozmorovlab/HiCcompare" }
         - { name: Paper, url: "https://doi.org/10.1186/s12859-018-2288-x" }
     - name: multiHiCcompare
+      image: multiHiCcompare
       kind: Bioconductor
       desc: Joint normalization of multiple Hi-C datasets and comparative analysis of complex Hi-C experiments.
       links:
@@ -17,6 +21,7 @@
         - { name: GitHub, url: "https://github.com/dozmorovlab/multiHiCcompare" }
         - { name: Paper, url: "https://doi.org/10.1093/bioinformatics/btz048" }
     - name: scHiCcompare
+      image: scHiCcompare
       kind: Bioconductor
       desc: Imputation, normalization, and differential interaction detection between two groups of single-cell Hi-C matrices.
       links:
@@ -24,6 +29,7 @@
         - { name: GitHub, url: "https://github.com/dozmorovlab/scHiCcompare" }
         - { name: Paper, url: "https://doi.org/10.1016/j.jmb.2025.169155" }
     - name: SpectralTAD
+      image: SpectralTAD
       kind: Bioconductor
       desc: Calling hierarchical topologically associating domains (TADs) using spectral clustering.
       links:
@@ -31,6 +37,7 @@
         - { name: GitHub, url: "https://github.com/dozmorovlab/SpectralTAD" }
         - { name: Paper, url: "https://doi.org/10.1186/s12859-020-03652-w" }
     - name: TADCompare
+      image: TADCompare
       kind: Bioconductor
       desc: Differential and time course analysis of TADs.
       links:
@@ -42,12 +49,14 @@
   intro: Predict domain and loop boundaries from epigenomic data, beyond the resolution of Hi-C.
   items:
     - name: EpiTADformer
+      image: EpiTADformer
       kind: Python
       desc: A transformer-based model for high-resolution TAD boundary detection using epigenomic signal embeddings.
       links:
         - { name: GitHub, url: "https://github.com/dozmorovlab/EpiTADformer" }
         - { name: Paper, url: "https://doi.org/10.1093/bioinformatics/btag892" }
     - name: preciseTAD
+      image: preciseTAD
       kind: Bioconductor
       desc: Base-level prediction of TAD and chromatin loop boundaries from epigenomic data.
       links:
@@ -56,6 +65,7 @@
         - { name: Paper, url: "https://doi.org/10.1093/bioinformatics/btab743" }
         - { name: "Boundaries for 60 cell lines (hg38 BED)", url: "https://drive.google.com/drive/folders/15Rc6PhrrBjThwE-5dSyNX-ILELaUu6uG?usp=sharing" }
     - name: preciseTADhub
+      image: preciseTADhub
       kind: Bioconductor data
       desc: Pre-trained random forest models obtained using preciseTAD.
       links:
@@ -65,6 +75,7 @@
   intro: Ready-to-use genomic coordinates and datasets for R/Bioconductor workflows.
   items:
     - name: excluderanges
+      image: excluderanges
       kind: Bioconductor data
       desc: Problematic genomic regions (exclusion sets, also known as blacklists) to avoid in genomic analyses, for human, mouse, and other organisms.
       links:
@@ -73,6 +84,7 @@
         - { name: Paper, url: "https://doi.org/10.1093/bioinformatics/btad198" }
         - { name: Benchmark, url: "https://doi.org/10.1093/bioinformatics/btag110" }
     - name: CTCF
+      image: CTCF
       kind: Bioconductor data
       desc: Genomic coordinates and orientation of predicted CTCF binding sites in human and mouse genome assemblies.
       links:
@@ -80,6 +92,7 @@
         - { name: GitHub, url: "https://github.com/mdozmorov/CTCF" }
         - { name: Paper, url: "https://doi.org/10.1093/bioadv/vbac097" }
     - name: HMP2Data
+      image: HMP2Data
       kind: Bioconductor data
       desc: Data from the integrative Human Microbiome Project (HMP2).
       links:
@@ -90,6 +103,7 @@
   intro: Interpret genomic regions and mixed-cell expression data.
   items:
     - name: nullranges
+      image: nullranges
       kind: Bioconductor, contributor
       desc: Generation of null sets of genomic ranges via bootstrapping or covariate matching.
       links:
@@ -98,6 +112,7 @@
         - { name: "bootRanges paper", url: "https://doi.org/10.1093/bioinformatics/btad190" }
         - { name: "matchRanges paper", url: "https://doi.org/10.1093/bioinformatics/btad197" }
     - name: GenomeRunner
+      image: GenomeRunner
       kind: Web server, Python
       desc: Enrichment analysis of genomic regions in epigenomic annotations.
       links:
@@ -106,6 +121,7 @@
         - { name: "2016 paper", url: "https://doi.org/10.1093/bioinformatics/btw169" }
         - { name: "2012 paper", url: "https://doi.org/10.1093/bioinformatics/btr666" }
     - name: lrcde
+      image: lrcde
       kind: R
       desc: Cell type-specific deconvolution and differential gene expression analysis.
       links:

@@ -19,7 +19,7 @@ Most updates are edits to one file in `_data`. Copy an existing entry and change
 |---|---|
 | Publications | `_data/publications.yml` |
 | News on the home page | `_data/news.yml` |
-| Software | `_data/software.yml` |
+| Software | `_data/software.yml`, images in `assets/img/software` |
 | Alumni | `_data/alumni.yml`, photos in `media/people` |
 | Courses, workshops | `_data/courses.yml`, `_data/workshops.yml` |
 | Numbers on the home page | `index.html` |

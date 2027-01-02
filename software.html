@@ -19,9 +19,12 @@ BiocManager::install("multiHiCcompare")</code></pre>
     <ul class="plain packages">
       {% for s in g.items %}
       <li>
-        <h3><a href="{{ s.links[0].url }}">{{ s.name }}</a> <span class="kind">{{ s.kind }}</span></h3>
-        <p>{{ s.desc }}</p>
-        <p class="links">{% for l in s.links %}<a href="{{ l.url }}">{{ l.name }}</a> {% endfor %}</p>
+        {% if s.image %}<a class="thumb" href="{{ s.links[0].url }}" tabindex="-1" aria-hidden="true"><img src="/assets/img/software/thumbs/{{ s.image }}.webp" alt="" width="480" height="251"></a>{% endif %}
+        <div>
+          <h3><a href="{{ s.links[0].url }}">{{ s.name }}</a> <span class="kind">{{ s.kind }}</span></h3>
+          <p>{{ s.desc }}</p>
+          <p class="links">{% for l in s.links %}<a href="{{ l.url }}">{{ l.name }}</a> {% endfor %}</p>
+        </div>
       </li>
       {% endfor %}
     </ul>
